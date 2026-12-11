@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Amir Ahmad Hashemi — Networking and Cybersecurity Specialist. Explore practical networking experience, technical skills, training, and projects.">
+  <meta name="author" content="Amir Ahmad Hashemi">
+  <link rel="canonical" href="https://hashemiamir480-boop.github.io/personal-website/en/">
+  <link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/">
+  <link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/">
+  <link rel="alternate" hreflang="x-default" href="https://hashemiamir480-boop.github.io/personal-website/">
+  <title>Amir Ahmad Hashemi — Networking &amp; Cybersecurity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    :root { --serif: 'Inter', Arial, sans-serif; }
+    body { direction: ltr; text-align: left; }
+    .eyebrow { letter-spacing: 1.2px; }
+    .sec-eyebrow, .fact-label, .project-meta .m-label { letter-spacing: .8px; }
+    .fact-value { text-align: right; }
+    .project-meta { border-left: 0; border-right: 1px solid var(--border); padding-left: 0; padding-right: 36px; }
+    .contact-list { text-align: left; }
+    .contact-solo { text-align: left; }
+    .contact-solo .sec-eyebrow, .contact-solo .sec-title { text-align: left; }
+    .contact-item .c-value { overflow-wrap: anywhere; }
+    .lang-link { color: var(--accent) !important; font-family: var(--mono); font-weight: 700; }
+    @media (max-width: 860px) {
+      .project-meta { border-right: 0; border-bottom: 1px solid var(--border); padding-right: 0; }
+      .contact-solo .sec-eyebrow, .contact-solo .sec-title { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="logo"><span class="dot"></span> A.HASHEMI</div>
+    <nav class="links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#training">Training</a>
+      <a href="#projects">Experience</a>
+      <a href="#contact">Contact</a>
+      <a href="../" class="lang-link" lang="fa" hreflang="fa">FA</a>
+    </nav>
+    <a href="#contact" class="nav-cta">Get in Touch</a>
+    <button class="menu-btn" aria-label="Toggle navigation" onclick="document.querySelector('nav.links').classList.toggle('open')"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="hero-photo">
+        <img src="../profile.jpg" alt="Amir Ahmad Hashemi"
+             onerror="this.onerror=null;this.replaceWith(Object.assign(document.createElement('div'),{className:'hero-photo-fallback',textContent:'AH'}));">
+      </div>
+      <div class="eyebrow">NETWORKING &amp; CYBERSECURITY</div>
+      <h1>Amir Ahmad <span>Hashemi</span></h1>
+      <p class="lead">
+        Networking and Cybersecurity Specialist with hands-on experience in small office network deployment and internship experience in a logistics project. Focused on building practical skills in networking, systems administration, and cybersecurity.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">Explore Experience ↓</a>
+        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="stat-num">9</div><div class="stat-label">Training Programs Completed</div></div>
+        <div><div class="stat-num">3</div><div class="stat-label">Planned Learning Goals</div></div>
+      </div>
+    </div>
+    <div class="diagram-box">
+      <svg class="net" viewBox="0 0 400 400" role="img" aria-label="Abstract network diagram">
+        <line class="edge edge-active" x1="200" y1="200" x2="90" y2="100"/>
+        <line class="edge edge-active" x1="200" y1="200" x2="310" y2="100"/>
+        <line class="edge edge-active" x1="200" y1="200" x2="90" y2="300"/>
+        <line class="edge edge-active" x1="200" y1="200" x2="310" y2="300"/>
+        <line class="edge" x1="90" y1="100" x2="60" y2="180"/>
+        <line class="edge" x1="310" y1="100" x2="340" y2="180"/>
+        <line class="edge" x1="90" y1="300" x2="60" y2="220"/>
+        <line class="edge" x1="310" y1="300" x2="340" y2="220"/>
+        <circle class="node-core" cx="200" cy="200" r="34"/>
+        <text class="node-label" x="200" y="204" text-anchor="middle" fill="var(--text)" font-size="11">HASHEM</text>
+        <circle class="node pulse" cx="90" cy="100" r="20"/>
+        <text class="node-label" x="90" y="104" text-anchor="middle">NET</text>
+        <circle class="node pulse" cx="310" cy="100" r="20" style="animation-delay:.5s"/>
+        <text class="node-label" x="310" y="104" text-anchor="middle">SEC</text>
+        <circle class="node pulse" cx="90" cy="300" r="20" style="animation-delay:1s"/>
+        <text class="node-label" x="90" y="304" text-anchor="middle">SRV</text>
+        <circle class="node pulse" cx="310" cy="300" r="20" style="animation-delay:1.5s"/>
+        <text class="node-label" x="310" y="304" text-anchor="middle">LAB</text>
+        <circle class="node" cx="60" cy="180" r="10"/>
+        <circle class="node" cx="340" cy="180" r="10"/>
+        <circle class="node" cx="60" cy="220" r="10"/>
+        <circle class="node" cx="340" cy="220" r="10"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="sec-eyebrow">ABOUT ME</div>
+      <h2 class="sec-title">From Interest to Practical Skills</h2>
+      <div class="about-text">
+        <p>
+          I am <strong>Amir Ahmad Hashemi</strong>, a networking and cybersecurity enthusiast with a diploma in Network and Software. I have pursued specialized training in networking, Linux, systems administration, and cybersecurity.
+        </p>
+        <p>
+          My practical experience includes setting up a small office network at Delta Engineering Company and completing an internship at the K20 Tipax Logistics Complex. I continue to develop my skills through hands-on exercises and a personal home lab.
+        </p>
+      </div>
+    </div>
+    <div class="facts">
+      <div class="fact"><span class="fact-label">Education</span><span class="fact-value">Diploma in Network and Software</span></div>
+      <div class="fact"><span class="fact-label">Training</span><span class="fact-value">Tehran Institute of Technology</span></div>
+      <div class="fact"><span class="fact-label">Focus Areas</span><span class="fact-value">Networking &amp; Cybersecurity</span></div>
+      <div class="fact"><span class="fact-label">Current Goal</span><span class="fact-value">Professional opportunities in IT</span></div>
+      <div class="fact"><span class="fact-label">Languages</span><span class="fact-value">Persian (Native), English (Intermediate)</span></div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-eyebrow">TECHNICAL SKILLS</div>
+      <h2 class="sec-title">Areas I Work With</h2>
+      <p class="sec-desc">A combination of technical training and practical experience in networking, systems, and cybersecurity fundamentals.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-icon">◈</div>
+        <h3>Networking</h3>
+        <p>Small network deployment, basic configuration, and troubleshooting.</p>
+        <div class="tag-row">
+          <span class="tag">Network+</span><span class="tag">TCP/IP</span><span class="tag">Network Troubleshooting</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">◆</div>
+        <h3>Cybersecurity</h3>
+        <p>Information security fundamentals, threat awareness, and ethical hacking concepts.</p>
+        <div class="tag-row">
+          <span class="tag">Security+</span><span class="tag">CEH Training</span><span class="tag">Security Fundamentals</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">▣</div>
+        <h3>Systems Administration</h3>
+        <p>Foundational knowledge of Windows Server, Linux, and identity management.</p>
+        <div class="tag-row">
+          <span class="tag">Windows Server</span><span class="tag">Linux</span><span class="tag">Active Directory</span><span class="tag">LPIC-1</span><span class="tag">LPIC-2</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section id="training">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-eyebrow">LEARNING PATH</div>
+      <h2 class="sec-title">Training &amp; Professional Development</h2>
+      <p class="sec-desc">Completed training programs and subjects I plan to study next. Training completion is not presented as an independently issued vendor certification.</p>
+    </div>
+    <div class="cert-track">
+      <div class="cert-row"><div class="cert-rail"><div class="cert-dot done"></div></div><div class="cert-content"><h4>ICDL</h4><span class="badge badge-done">Completed</span></div></div>
+      <div class="cert-row"><div class="cert-rail"><div class="cert-dot done"></div></div><div class="cert-content"><h4>CompTIA A+ Training</h4><span class="badge badge-done">Completed</span></div></div>
+      <div class="cert-row"><div class="cert-rail"><div class="cert-dot done"></div></div><div class="cert-content"><h4>CompTIA Network+ Training</h4><span class="badge badge-done">Completed</span></div></div>
+      <div class="cert-row"><div class="cert-rail"><div class="cert-dot done"></div></div><div class="cert-content"><h4>CompTIA Security+ Training</h4><span class="badge badge-done">Completed</span></div></div>
+      <div class="cert-row"><div class="cert-rail"><div class="cert-dot done"></div></div><div class="cert-content"><h4>MCSA 2025 — Five-Course Training Package</h4><span class="badge badge-done">Completed</span></div></div>
+      <div class="cert-row"><div class="cert-rail"><div class="cert-dot done"></div></div><div class="cert-content"><h4>LPIC-1 Training</h4><span class="badge badge-done">Completed</span></div></div>
+      <div class="cert-row"><div class="cert-rail"><div class="cert-dot done"></div></div><div class="cert-content"><h4>LPIC-2 Training</h4><span class="badge badge-done">Completed</span></div></div>
+      <div class="cert-row"><div class="cert-rail"><div class="cert-dot done"></div></div><div class="cert-content"><h4>Certified Ethical Hacker (CEH) Training</h4><span class="badge badge-done">Completed</span></div></div>
+      <div class="cert-row"><div class="cert-rail"><div class="cert-dot done"></div></div><div class="cert-content"><h4>CCNA Routing &amp; Switching Training</h4><span class="badge badge-done">Completed</span></div></div>
+      <div class="cert-row"><div class="cert-rail"><div class="cert-dot"></div></div><div class="cert-content"><h4>PWK (OSCP)</h4><span class="badge badge-plan">Planned</span></div></div>
+      <div class="cert-row"><div class="cert-rail"><div class="cert-dot"></div></div><div class="cert-content"><h4>CCNP</h4><span class="badge badge-plan">Planned</span></div></div>
+      <div class="cert-row"><div class="cert-rail"><div class="cert-dot"></div></div><div class="cert-content"><h4>CCIE</h4><span class="badge badge-plan">Planned</span></div></div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-eyebrow">PRACTICAL EXPERIENCE</div>
+      <h2 class="sec-title">Projects &amp; Experience</h2>
+      <p class="sec-desc">Practical experience alongside ongoing technical learning.</p>
+    </div>
+
+    <div class="project-card">
+      <div class="project-meta">
+        <div><div class="m-label">Project Type</div><div class="m-value">Small Office Network Deployment</div></div>
+        <div><div class="m-label">Organization</div><div class="m-value">Delta Engineering Company</div></div>
+        <div><div class="m-label">Network Size</div><div class="m-value">Approximately 15 computers and 3 security cameras</div></div>
+        <div><div class="m-label">Role</div><div class="m-value">Network Setup</div></div>
+      </div>
+      <div class="project-body">
+        <h3>Small Office Network Deployment</h3>
+        <p>Set up a small office network for Delta Engineering Company.</p>
+        <ul>
+          <li>Implemented network connectivity for approximately 15 computers.</li>
+          <li>Included connectivity for 3 security cameras.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-meta">
+        <div><div class="m-label">Experience Type</div><div class="m-value">Internship</div></div>
+        <div><div class="m-label">Project</div><div class="m-value">K20 Tipax Logistics Complex</div></div>
+        <div><div class="m-label">Location</div><div class="m-value">West Tehran, Iran</div></div>
+      </div>
+      <div class="project-body">
+        <h3>Internship — K20 Tipax Logistics Complex</h3>
+        <p>Internship experience in an operational logistics project, providing exposure to a real-world working environment alongside networking and troubleshooting activities.</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-meta">
+        <div><div class="m-label">Environment</div><div class="m-value">Personal Home Lab</div></div>
+        <div><div class="m-label">Focus</div><div class="m-value">Networking &amp; Cybersecurity</div></div>
+      </div>
+      <div class="project-body">
+        <h3>Personal Home Lab &amp; Practical Scenarios</h3>
+        <p>Maintaining a personal lab environment to practice networking and cybersecurity scenarios, with a focus on configuration, implementation, and troubleshooting. I also collaborate with peers on practical technical exercises.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-solo">
+      <div class="sec-eyebrow">CONTACT</div>
+      <h2 class="sec-title">Let's Connect</h2>
+      <p class="sec-desc" style="margin-bottom:8px;">I am open to connecting with IT professionals and exploring opportunities in networking and cybersecurity.</p>
+      <div class="contact-list">
+        <div class="contact-item"><div class="c-icon">@</div><div><div class="c-label">EMAIL</div><div class="c-value"><a href="mailto:hashemiamir480@gmail.com">hashemiamir480@gmail.com</a></div></div></div>
+        <div class="contact-item"><div class="c-icon">in</div><div><div class="c-label">LINKEDIN</div><div class="c-value"><a href="https://www.linkedin.com/in/amirahmad-hashemi-7ab909413/" target="_blank" rel="noopener noreferrer">Amir Ahmad Hashemi</a></div></div></div>
+        <div class="contact-item"><div class="c-icon">TG</div><div><div class="c-label">TELEGRAM</div><div class="c-value"><a href="https://t.me/BIGHASHEM" target="_blank" rel="noopener noreferrer">@BIGHASHEM</a></div></div></div>
+        <div class="contact-item"><div class="c-icon">WA</div><div><div class="c-label">WHATSAPP</div><div class="c-value"><a href="https://wa.me/989912637695" target="_blank" rel="noopener noreferrer">Message me on WhatsApp</a></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Amir Ahmad Hashemi</footer>
+
+</body>
+</html>
