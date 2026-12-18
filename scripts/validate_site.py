@@ -193,8 +193,9 @@ def main() -> int:
     # Require reciprocal fa/en language links on all public localized pages.
     origin = "https://hashemiamir480-boop.github.io/personal-website/"
     pairs = [
-        (f"fa/{file}", f"en/{file}", f"fa/{file}", f"en/{file}")
-        for file in ("index.html", "about.html", "skills.html", "courses.html", "projects.html", "contact.html")
+        ("fa/index.html", "en/index.html", "fa/", "en/"),
+        *[(f"fa/{file}", f"en/{file}", f"fa/{file}", f"en/{file}")
+          for file in ("about.html", "skills.html", "courses.html", "projects.html", "contact.html")],
     ]
     for fa_page, en_page, fa_route, en_route in pairs:
         for relative, expected_fa, expected_en in (
