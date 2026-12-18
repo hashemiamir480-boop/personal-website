@@ -80,3 +80,5 @@ Branch: main
 - [COMPLETED] Extend static validation to require a focusable main landmark on each localized page.
 
 - [COMPLETED] Add a static security regression check requiring noopener and noreferrer on all target=_blank links.
+
+- [COMPLETED] Complete social-sharing metadata for both About pages and require Open Graph/Twitter metadata on all localized public pages.

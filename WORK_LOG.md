@@ -93,3 +93,5 @@
 | 2026-12-18 | Skip-navigation focus and font connection optimization | All six localized pages, scripts/validate_site.py | Made each main landmark programmatically focusable for keyboard skip navigation and added a preconnect hint for the jsDelivr font host. Validator now guards the focus target. | Source-level assertions and CI pending; no browser timing data available. | COMPLETED |
 
 | 2026-12-18 | External-link security regression guard | scripts/validate_site.py | Validator now rejects target=_blank anchors that omit noopener or noreferrer; vCard validation also checks that email and mobile fields are present. | Static source review; CI pending. | COMPLETED |
+
+| 2026-12-18 | Social preview metadata parity | fa/about.html, en/about.html, scripts/validate_site.py | Added profile-image and Twitter-card metadata to About pages; validator now requires core Open Graph and Twitter metadata across all localized pages. | Source-level metadata checks; CI pending. | COMPLETED |
