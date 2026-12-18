@@ -402,6 +402,31 @@
   © 2026 امیر احمد هاشمی
 </footer>
 
-<script>function togglePrimaryNavigation(button){const nav=document.getElementById(button.getAttribute("aria-controls"));const isOpen=nav.classList.toggle("open");button.setAttribute("aria-expanded",String(isOpen));}document.querySelectorAll("#primary-navigation a").forEach(link=>link.addEventListener("click",()=>{const nav=document.getElementById("primary-navigation");const button=document.querySelector(".menu-btn");nav.classList.remove("open");if(button)button.setAttribute("aria-expanded","false");}));</script>
+<script>
+function togglePrimaryNavigation(button){
+  const nav=document.getElementById(button.getAttribute("aria-controls"));
+  const isOpen=nav.classList.toggle("open");
+  button.setAttribute("aria-expanded",String(isOpen));
+}
+function closePrimaryNavigation(returnFocus=false){
+  const nav=document.getElementById("primary-navigation");
+  const button=document.querySelector(".menu-btn");
+  if(!nav||!button)return;
+  nav.classList.remove("open");
+  button.setAttribute("aria-expanded","false");
+  if(returnFocus)button.focus();
+}
+document.querySelectorAll("#primary-navigation a").forEach(link=>link.addEventListener("click",()=>closePrimaryNavigation()));
+document.addEventListener("keydown",event=>{
+  if(event.key==="Escape")closePrimaryNavigation(true);
+});
+document.addEventListener("click",event=>{
+  const nav=document.getElementById("primary-navigation");
+  const button=document.querySelector(".menu-btn");
+  if(nav&&button&&nav.classList.contains("open")&&!nav.contains(event.target)&&!button.contains(event.target)){
+    closePrimaryNavigation();
+  }
+});
+</script>
 </body>
 </html>
