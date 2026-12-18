@@ -78,3 +78,5 @@
 | 23:4x +03:30 | Extended static validator | scripts/validate_site.py | Added checks for reciprocal language alternates, sitemap alternate targets, and localized page reachability | CI validation pending | IN PROGRESS |
 
 | 23:4x +03:30 | Factual-content audit of new portfolio pages | fa/projects.html, en/projects.html | Removed specific task claims that were not independently confirmed; retained verified network setup, approximate device count, and internship classification | Source diff reviewed; CI run on next commit | COMPLETED |
+
+| 23:4x +03:30 | Reduced profile-image layout-shift risk | fa/index.html, en/index.html | Added measured intrinsic width and height attributes (640 × 640) to both above-the-fold profile images | Dimensions match previously inspected JPEG metadata; CI pending | COMPLETED |

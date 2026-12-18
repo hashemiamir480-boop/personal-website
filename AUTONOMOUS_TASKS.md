@@ -61,3 +61,5 @@ Branch: main
 - [PENDING] Run CI, fix regressions, and verify deployment.
 - [PENDING] Review shared page behavior and navigation consistency.
 - [BLOCKED] Browser screenshots, real-device tests, and Lighthouse remain unavailable without a browser runtime.
+
+- [COMPLETED] Add intrinsic 640×640 dimensions to the high-priority profile image to reserve its layout space and reduce image-related layout shift.
