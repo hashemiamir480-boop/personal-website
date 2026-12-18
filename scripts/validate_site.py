@@ -26,6 +26,8 @@ class PageParser(HTMLParser):
         self.alternates: dict[str, str] = {}
         self.jsonld_buffer: list[str] | None = None
         self.html_lang: str | None = None
+        self.html_dir: str | None = None
+        self.h1_count = 0
         self.has_title = False
         self.has_description = False
         self.in_title = False
@@ -34,6 +36,9 @@ class PageParser(HTMLParser):
         attrs = dict(attrs)
         if tag == "html":
             self.html_lang = attrs.get("lang")
+            self.html_dir = attrs.get("dir")
+        if tag == "h1":
+            self.h1_count += 1
         if tag == "title":
             self.in_title = True
         if tag == "meta" and attrs.get("name", "").lower() == "description" and attrs.get("content", "").strip():
@@ -132,6 +137,13 @@ def main() -> int:
             errors.append(f"{relative_page}: missing html lang attribute")
         if not parser.has_title:
             errors.append(f"{relative_page}: missing page title")
+
+        if relative_page.startswith(("fa/", "en/")):
+            expected_dir = "rtl" if relative_page.startswith("fa/") else "ltr"
+            if parser.html_dir != expected_dir:
+                errors.append(f"{relative_page}: expected dir={expected_dir}, found {parser.html_dir}")
+            if parser.h1_count != 1:
+                errors.append(f"{relative_page}: expected exactly one h1, found {parser.h1_count}")
         if relative_page != "404.html" and not parser.has_description:
             errors.append(f"{relative_page}: missing meta description")
         parsed[page.resolve()] = parser

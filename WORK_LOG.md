@@ -80,3 +80,5 @@
 | 23:4x +03:30 | Factual-content audit of new portfolio pages | fa/projects.html, en/projects.html | Removed specific task claims that were not independently confirmed; retained verified network setup, approximate device count, and internship classification | Source diff reviewed; CI run on next commit | COMPLETED |
 
 | 23:4x +03:30 | Reduced profile-image layout-shift risk | fa/index.html, en/index.html | Added measured intrinsic width and height attributes (640 × 640) to both above-the-fold profile images | Dimensions match previously inspected JPEG metadata; CI pending | COMPLETED |
+
+| 23:5x +03:30 | Expanded semantic HTML checks | scripts/validate_site.py | Added checks for language-direction correctness and exactly one primary H1 on each localized content page | Pending CI run 50376945724 is still running against the preceding validator batch | IN PROGRESS |
