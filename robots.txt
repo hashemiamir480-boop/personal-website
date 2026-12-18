@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hashemiamir480-boop.github.io/personal-website/sitemap.xml
