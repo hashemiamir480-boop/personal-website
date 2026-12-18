@@ -32,6 +32,7 @@ A static, bilingual personal website hosted with GitHub Pages from the `main` br
 - Preserve the dark palette, gold accent, shared typography, and existing visual language.
 - Test both directions (RTL/LTR), mobile navigation, visible keyboard focus, skip links, and reduced-motion behavior after layout changes.
 - Keep meaningful image alternative text and unique HTML IDs.
+- Keep the above-the-fold profile image prioritized; only add explicit image dimensions after measuring the real source image.
 - Keep internal links relative so the site continues working under the GitHub Pages project path.
 
 ## Deployment
