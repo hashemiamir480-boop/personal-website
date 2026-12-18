@@ -288,3 +288,15 @@
   font-weight:700;transform:translateY(-160%);transition:transform .2s ease;
 }
 .skip-link:focus{transform:translateY(0);}
+
+
+/* Progressive enhancement: mobile navigation without JavaScript */
+.no-js .menu-btn{display:none!important;}
+@media (max-width:860px){
+  .no-js .nav-inner{flex-wrap:wrap;gap:12px;}
+  .no-js nav.links{display:flex!important;position:static;inset:auto;flex:1 1 100%;flex-direction:row;flex-wrap:wrap;gap:8px 18px;padding:8px 0;background:transparent;border:0;}
+  .no-js nav.links a{padding:6px 0;border:0;}
+  .no-js .nav-cta{display:none;}
+}
+.contact-card-action{padding:16px 0;border-bottom:1px solid var(--border);}
+.contact-card-action .btn{min-height:44px;}

@@ -64,3 +64,9 @@ Branch: main
 - [BLOCKED] Browser screenshots, real-device tests, and Lighthouse remain unavailable without a browser runtime.
 
 - [COMPLETED] Add intrinsic 640×640 dimensions to the high-priority profile image to reserve its layout space and reduce image-related layout shift.
+
+- [COMPLETED] Add a no-JavaScript navigation fallback across all six localized pages; JavaScript-enabled mobile navigation retains its interactive menu.
+- [COMPLETED] Remove residual unverified home-lab wording and replace an overly broad internship description with the verified project/location.
+- [COMPLETED] Add a downloadable vCard contact file and bilingual save-contact action using the contact details already published on the site.
+- [COMPLETED] Extend static validation to guard the progressive-enhancement fallback and vCard integrity.
+- [BLOCKED] Real browser/no-JavaScript rendering, screen-reader testing, responsive screenshots, and Lighthouse remain unavailable without a browser runtime.

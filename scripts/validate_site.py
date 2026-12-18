@@ -144,6 +144,9 @@ def main() -> int:
                 errors.append(f"{relative_page}: expected dir={expected_dir}, found {parser.html_dir}")
             if parser.h1_count != 1:
                 errors.append(f"{relative_page}: expected exactly one h1, found {parser.h1_count}")
+            source = page.read_text(encoding="utf-8")
+            if 'class="no-js"' not in source or 'classList.replace("no-js","js")' not in source:
+                errors.append(f"{relative_page}: missing progressive-enhancement JavaScript state")
         if relative_page != "404.html" and not parser.has_description:
             errors.append(f"{relative_page}: missing meta description")
         parsed[page.resolve()] = parser
@@ -252,6 +255,17 @@ def main() -> int:
         content = css.read_text(encoding="utf-8")
         if content.count("{") != content.count("}"):
             errors.append("css/style.css: unbalanced curly braces")
+        if ".no-js nav.links" not in content or ".no-js .menu-btn" not in content:
+            errors.append("css/style.css: missing no-JavaScript navigation fallback")
+
+    contact_card = ROOT / "contact.vcf"
+    if not contact_card.is_file():
+        errors.append("contact.vcf is missing")
+    else:
+        card = contact_card.read_text(encoding="utf-8")
+        for required in ("BEGIN:VCARD", "VERSION:3.0", "FN:Amir Ahmad Hashemi", "END:VCARD"):
+            if required not in card:
+                errors.append(f"contact.vcf: missing {required}")
 
     if errors:
         print("Static site validation failed:")
