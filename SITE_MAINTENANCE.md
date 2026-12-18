@@ -10,6 +10,8 @@ A static, bilingual personal website hosted with GitHub Pages from the `main` br
 - `fa/Resume.pdf` — Persian resume PDF.
 - `en/index.html` — English homepage.
 - `en/about.html` — English About page.
+- `fa/projects.html` — Persian projects and practical experience.
+- `en/projects.html` — English projects and practical experience.
 - `en/Amir_Ahmad_Hashemi_CV.pdf` — English resume PDF.
 - `css/style.css` — shared design system and responsive styles.
 - `images/profile.jpg` — profile image.
@@ -21,6 +23,7 @@ A static, bilingual personal website hosted with GitHub Pages from the `main` br
 
 ## Editing content safely
 1. Keep Persian pages in RTL and English pages in LTR; preserve the correct `lang` attribute.
+2. Keep the Persian and English portfolio pages aligned, and link them from the homepage and About-page navigation.
 2. Keep the two homepages aligned on education, training, practical experience, projects, and contact details.
 3. Do not describe training packages as vendor-issued certifications unless the credential itself is verified. In particular, MCSA 2025 is a five-course training package, not an official Microsoft MCSA certification.
 4. Do not invent dates, employment duration, job titles, language proficiency, credentials, clients, or project outcomes.
