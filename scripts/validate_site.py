@@ -23,6 +23,7 @@ class PageParser(HTMLParser):
         self.stack: list[str] = []
         self.ids: set[str] = set()
         self.references: list[str] = []
+        self.alternates: dict[str, str] = {}
         self.jsonld_buffer: list[str] | None = None
         self.html_lang: str | None = None
         self.has_title = False
@@ -37,6 +38,8 @@ class PageParser(HTMLParser):
             self.in_title = True
         if tag == "meta" and attrs.get("name", "").lower() == "description" and attrs.get("content", "").strip():
             self.has_description = True
+        if tag == "link" and "alternate" in attrs.get("rel", "").lower().split() and attrs.get("hreflang") and attrs.get("href"):
+            self.alternates[attrs["hreflang"].lower()] = attrs["href"]
         if tag == "img" and not attrs.get("alt", "").strip():
             errors.append(f"{self.path}: image is missing meaningful alt text")
         if tag not in VOID:
@@ -146,12 +149,58 @@ def main() -> int:
                 if target_parser and fragment not in target_parser.ids:
                     errors.append(f"{page.relative_to(ROOT)}: missing fragment #{fragment} in {target.relative_to(ROOT)}")
 
+
+    # Require reciprocal fa/en language links on all public localized pages.
+    origin = "https://hashemiamir480-boop.github.io/personal-website/"
+    pairs = [
+        ("fa/index.html", "en/index.html", "fa/", "en/"),
+        ("fa/about.html", "en/about.html", "fa/about.html", "en/about.html"),
+        ("fa/projects.html", "en/projects.html", "fa/projects.html", "en/projects.html"),
+    ]
+    for fa_page, en_page, fa_route, en_route in pairs:
+        for relative, expected_fa, expected_en in (
+            (fa_page, origin + fa_route, origin + en_route),
+            (en_page, origin + fa_route, origin + en_route),
+        ):
+            parser = parsed.get((ROOT / relative).resolve())
+            if parser is None:
+                errors.append(f"{relative}: localized page is missing")
+                continue
+            if parser.alternates.get("fa") != expected_fa:
+                errors.append(f"{relative}: incorrect or missing hreflang=fa")
+            if parser.alternates.get("en") != expected_en:
+                errors.append(f"{relative}: incorrect or missing hreflang=en")
+
+    # Ensure each localized content page can be discovered from its language homepage.
+    for homepage, expected in (
+        ("fa/", ("fa/index.html", "fa/about.html", "fa/projects.html")),
+        ("en/", ("en/index.html", "en/about.html", "en/projects.html")),
+    ):
+        start = (ROOT / homepage / "index.html").resolve()
+        reachable = {start}
+        queue = [start]
+        while queue:
+            current = queue.pop(0)
+            current_parser = parsed.get(current)
+            if not current_parser:
+                continue
+            for raw in current_parser.references:
+                target, _fragment = resolve_local(current, raw)
+                if target and target.suffix.lower() == ".html" and target.resolve() in parsed and target.resolve() not in reachable:
+                    reachable.add(target.resolve())
+                    queue.append(target.resolve())
+        for relative in expected:
+            if (ROOT / relative).resolve() not in reachable:
+                errors.append(f"{relative}: orphaned from {homepage} homepage navigation")
+
     sitemap = ROOT / "sitemap.xml"
     if sitemap.exists():
         try:
             sitemap_root = ET.parse(sitemap).getroot()
+            sitemap_urls = set()
             for item in sitemap_root.findall(".//{*}loc"):
                 location = item.text or ""
+                sitemap_urls.add(location)
                 url_path = unquote(urlsplit(location).path)
                 prefix = "/personal-website/"
                 if url_path.startswith(prefix):
@@ -163,6 +212,20 @@ def main() -> int:
                     target = target / "index.html"
                 if not target.is_file():
                     errors.append(f"sitemap.xml: listed page does not exist: {location}")
+
+            for url_node in sitemap_root.findall(".//{*}url"):
+                loc_node = url_node.find("{*}loc")
+                if loc_node is None or not (loc_node.text or "").strip():
+                    errors.append("sitemap.xml: url entry is missing loc")
+                    continue
+                loc = (loc_node.text or "").strip()
+                alternates = {
+                    node.attrib.get("hreflang", "").lower(): node.attrib.get("href", "")
+                    for node in url_node.findall("{*}link")
+                    if node.attrib.get("rel") == "alternate"
+                }
+                if alternates.get("fa") not in sitemap_urls or alternates.get("en") not in sitemap_urls:
+                    errors.append(f"sitemap.xml: {loc} must reference fa/en URLs also listed in the sitemap")
         except ET.ParseError as exc:
             errors.append(f"sitemap.xml: invalid XML: {exc}")
     else:

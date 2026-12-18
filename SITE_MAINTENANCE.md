@@ -24,12 +24,12 @@ A static, bilingual personal website hosted with GitHub Pages from the `main` br
 ## Editing content safely
 1. Keep Persian pages in RTL and English pages in LTR; preserve the correct `lang` attribute.
 2. Keep the Persian and English portfolio pages aligned, and link them from the homepage and About-page navigation.
-2. Keep the two homepages aligned on education, training, practical experience, projects, and contact details.
-3. Do not describe training packages as vendor-issued certifications unless the credential itself is verified. In particular, MCSA 2025 is a five-course training package, not an official Microsoft MCSA certification.
-4. Do not invent dates, employment duration, job titles, language proficiency, credentials, clients, or project outcomes.
-5. The Delta Engineering network project should remain described as a small office network for approximately 15 computers and 3 cameras.
-6. K20 Tipax should remain identified as an internship.
-7. Do not add certificate file downloads unless explicitly requested; the current downloadable files are the resumes.
+3. Keep the two homepages aligned on education, training, practical experience, projects, and contact details.
+4. Do not describe training packages as vendor-issued certifications unless the credential itself is verified. In particular, MCSA 2025 is a five-course training package, not an official Microsoft MCSA certification.
+5. Do not invent dates, employment duration, job titles, language proficiency, credentials, clients, or project outcomes.
+6. The Delta Engineering network project should remain described as a small office network for approximately 15 computers and 3 cameras.
+7. K20 Tipax should remain identified as an internship.
+8. Do not add certificate file downloads unless explicitly requested; the current downloadable files are the resumes.
 
 ## Design and accessibility
 - Preserve the dark palette, gold accent, shared typography, and existing visual language.
