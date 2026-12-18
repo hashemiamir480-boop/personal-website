@@ -289,6 +289,7 @@ function togglePrimaryNavigation(button){
   const nav=document.getElementById(button.getAttribute("aria-controls"));
   const isOpen=nav.classList.toggle("open");
   button.setAttribute("aria-expanded",String(isOpen));
+  if(isOpen){const firstLink=nav.querySelector("a");if(firstLink)firstLink.focus();}
 }
 function closePrimaryNavigation(returnFocus=false){
   const nav=document.getElementById("primary-navigation");
@@ -298,7 +299,14 @@ function closePrimaryNavigation(returnFocus=false){
   button.setAttribute("aria-expanded","false");
   if(returnFocus)button.focus();
 }
-document.querySelectorAll("#primary-navigation a").forEach(link=>link.addEventListener("click",()=>closePrimaryNavigation()));
+document.querySelectorAll("#primary-navigation a").forEach(link=>link.addEventListener("click",()=>{
+  const href=link.getAttribute("href");
+  closePrimaryNavigation();
+  if(href&&href.startsWith("#")){
+    const target=document.getElementById(href.slice(1));
+    if(target)setTimeout(()=>{if(!target.hasAttribute("tabindex"))target.setAttribute("tabindex","-1");target.focus({preventScroll:true});},0);
+  }
+}));
 document.addEventListener("keydown",event=>{
   if(event.key==="Escape")closePrimaryNavigation(true);
 });
