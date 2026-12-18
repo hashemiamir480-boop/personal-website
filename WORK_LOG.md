@@ -20,3 +20,6 @@
 | Not available | Added crawler discovery files | robots.txt, sitemap.xml | Sitemap includes Persian and English homepages plus Persian About page | File presence and content checked | COMPLETED |
 | Not available | Verified key asset targets in repository directories | images/profile.jpg, fa/Resume.pdf, en/Amir_Ahmad_Hashemi_CV.pdf | Portrait and both resume PDFs exist at referenced paths | GitHub Contents API directory listing | COMPLETED |
 | Not available | Ran static QA assertions | fa/index.html, en/index.html, fa/about.html, css/style.css, robots.txt, sitemap.xml | All 10 source-level checks passed | Does not replace browser, Lighthouse, or deployed-site tests | COMPLETED |
+
+| Not available | Added keyboard skip navigation | fa/index.html, en/index.html, fa/about.html, css/style.css | Keyboard users can bypass repeated navigation and jump to main content | Static checks: skip target exists, IDs are unique, all in-page fragment links resolve | COMPLETED |
+| 2026-12-18 19:18 UTC | Checked GitHub Pages workflow after commits | GitHub Actions | Latest Pages build run was queued/pending at time of check | Deployment not yet confirmed successful; run ID 50369905692 | PENDING |
