@@ -66,7 +66,7 @@
 <header class="nav">
   <div class="nav-inner">
     <a class="logo" href="./"><span class="dot"></span> A.HASHEMI</a>
-    <nav class="links" aria-label="ناوبری اصلی">
+    <nav class="links" id="primary-navigation" aria-label="ناوبری اصلی">
       <a href="./">صفحه اصلی</a>
       <a href="./#skills">مهارت‌ها</a>
       <a href="./#projects">نمونه‌کار</a>
@@ -74,7 +74,7 @@
       <a href="../en/" class="lang-link" lang="en" hreflang="en">EN</a>
     </nav>
     <a href="./#contact" class="nav-cta">شروع همکاری</a>
-    <button class="menu-btn" aria-label="باز و بسته کردن منو" onclick="document.querySelector('nav.links').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <button class="menu-btn" type="button" aria-label="باز و بسته کردن منو" aria-controls="primary-navigation" aria-expanded="false" onclick="togglePrimaryNavigation(this)"><span></span><span></span><span></span></button>
   </div>
 </header>
 
@@ -155,5 +155,6 @@
 </main>
 
 <footer class="story-footer">© 2026 امیر احمد هاشمی &nbsp; / &nbsp; BUILT WITH CURIOSITY</footer>
+<script>function togglePrimaryNavigation(button){const nav=document.getElementById(button.getAttribute("aria-controls"));const isOpen=nav.classList.toggle("open");button.setAttribute("aria-expanded",String(isOpen));}document.querySelectorAll("#primary-navigation a").forEach(link=>link.addEventListener("click",()=>{const nav=document.getElementById("primary-navigation");const button=document.querySelector(".menu-btn");nav.classList.remove("open");if(button)button.setAttribute("aria-expanded","false");}));</script>
 </body>
 </html>
