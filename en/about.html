@@ -83,13 +83,7 @@
 <header class="nav">
   <div class="nav-inner">
     <a class="logo" href="./"><span class="dot"></span> A.HASHEMI</a>
-    <nav class="links" id="primary-navigation" aria-label="Primary navigation">
-      <a href="./">Home</a>
-      <a href="./#skills">Skills</a>
-      <a href="./projects.html">Portfolio</a>
-      <a href="./#contact">Contact</a>
-      <a href="../fa/about.html" class="lang-link" lang="fa" hreflang="fa">FA</a>
-    </nav>
+    <header class="nav"><div class="nav-inner"><a class="logo" href="./"><span class="dot"></span> A.HASHEMI</a><nav class="links" id="primary-navigation" aria-label="Primary navigation"><a href="about.html" aria-current="page">About</a><a href="skills.html">Skills</a><a href="courses.html">Courses</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a><a class="lang-link" href="../fa/about.html" lang="fa" hreflang="fa">FA</a></nav><button class="menu-btn" type="button" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false" onclick="togglePrimaryNavigation(this)"><span></span><span></span><span></span></button></div></header>
     <a href="./#contact" class="nav-cta">Get in Touch</a>
     <button class="menu-btn" type="button" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false" onclick="togglePrimaryNavigation(this)"><span></span><span></span><span></span></button>
   </div>
@@ -152,40 +146,6 @@
   </section>
 </main>
 <footer class="story-footer">© 2026 Amir Ahmad Hashemi &nbsp; / &nbsp; BUILT WITH CURIOSITY</footer>
-<script>
-function togglePrimaryNavigation(button){
-  const nav=document.getElementById(button.getAttribute("aria-controls"));
-  const isOpen=nav.classList.toggle("open");
-  button.setAttribute("aria-expanded",String(isOpen));
-  if(isOpen){const firstLink=nav.querySelector("a");if(firstLink)firstLink.focus();}
-}
-function closePrimaryNavigation(returnFocus=false){
-  const nav=document.getElementById("primary-navigation");
-  const button=document.querySelector(".menu-btn");
-  if(!nav||!button)return;
-  nav.classList.remove("open");
-  button.setAttribute("aria-expanded","false");
-  if(returnFocus)button.focus();
-}
-document.querySelectorAll("#primary-navigation a").forEach(link=>link.addEventListener("click",()=>{
-  const href=link.getAttribute("href");
-  closePrimaryNavigation();
-  if(href&&href.startsWith("#")){
-    const target=document.getElementById(href.slice(1));
-    if(target)setTimeout(()=>{if(!target.hasAttribute("tabindex"))target.setAttribute("tabindex","-1");target.focus({preventScroll:true});},0);
-  }
-}));
-document.addEventListener("keydown",event=>{
-  const nav=document.getElementById("primary-navigation");
-  if(event.key==="Escape"&&nav&&nav.classList.contains("open"))closePrimaryNavigation(true);
-});
-document.addEventListener("click",event=>{
-  const nav=document.getElementById("primary-navigation");
-  const button=document.querySelector(".menu-btn");
-  if(nav&&button&&nav.classList.contains("open")&&!nav.contains(event.target)&&!button.contains(event.target)){
-    closePrimaryNavigation();
-  }
-});
-</script>
+<script>function togglePrimaryNavigation(b){const n=document.getElementById(b.getAttribute("aria-controls")),o=n.classList.toggle("open");b.setAttribute("aria-expanded",String(o));if(o){const a=n.querySelector("a");if(a)a.focus()}}function closePrimaryNavigation(f=false){const n=document.getElementById("primary-navigation"),b=document.querySelector(".menu-btn");if(!n||!n.classList.contains("open"))return;n.classList.remove("open");b.setAttribute("aria-expanded","false");if(f)b.focus()}document.querySelectorAll("#primary-navigation a").forEach(a=>a.addEventListener("click",()=>closePrimaryNavigation()));document.addEventListener("keydown",e=>{const n=document.getElementById("primary-navigation");if(e.key==="Escape"&&n&&n.classList.contains("open"))closePrimaryNavigation(true)});document.addEventListener("click",e=>{const n=document.getElementById("primary-navigation"),b=document.querySelector(".menu-btn");if(n&&b&&n.classList.contains("open")&&!n.contains(e.target)&&!b.contains(e.target))closePrimaryNavigation()});</script>
 </body>
 </html>

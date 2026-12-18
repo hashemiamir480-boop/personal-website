@@ -112,3 +112,8 @@ The product owner explicitly requires five separate HTML pages per language (ten
 4. Skills, Courses, and Contact pages contain accurate, verified, useful content with no invented claims.
 5. All pages have correct RTL/LTR, metadata, canonical/hreflang, social previews, sitemap entries, accessibility, and responsive behavior.
 6. Static validator and CI pass; deployment is checked after merge.
+
+- [IN PROGRESS] Build the approved ten standalone bilingual destination pages and shared five-destination navigation.
+- [COMPLETED] Created Persian and English Skills, Courses, and Contact standalone pages; updated existing About and Projects navigation and both homepage navigation bars.
+- [COMPLETED] Added equivalent-page language switching, per-page canonical/hreflang/social metadata, and sitemap entries for all twelve localized URLs (homepages plus ten destinations).
+- [IN PROGRESS] Extend and run static validation; verify CI and review the complete pull-request diff.

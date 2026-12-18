@@ -1,34 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://hashemiamir480-boop.github.io/personal-website/fa/</loc>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/fa/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/"/>
-  </url>
-  <url>
-    <loc>https://hashemiamir480-boop.github.io/personal-website/en/</loc>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/fa/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/"/>
-  </url>
-  <url>
-    <loc>https://hashemiamir480-boop.github.io/personal-website/fa/about.html</loc>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/fa/about.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/about.html"/>
-  </url>
-  <url>
-    <loc>https://hashemiamir480-boop.github.io/personal-website/en/about.html</loc>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/fa/about.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/about.html"/>
-  </url>
-  <url>
-    <loc>https://hashemiamir480-boop.github.io/personal-website/fa/projects.html</loc>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/fa/projects.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/projects.html"/>
-  </url>
-  <url>
-    <loc>https://hashemiamir480-boop.github.io/personal-website/en/projects.html</loc>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/fa/projects.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/projects.html"/>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://hashemiamir480-boop.github.io/personal-website/fa/</loc><xhtml:link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/fa/"/><xhtml:link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/"/></url>
+<url><loc>https://hashemiamir480-boop.github.io/personal-website/en/</loc><xhtml:link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/fa/"/><xhtml:link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/"/></url>
+<url><loc>https://hashemiamir480-boop.github.io/personal-website/fa/about.html</loc><xhtml:link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/fa/about.html"/><xhtml:link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/about.html"/></url>
+<url><loc>https://hashemiamir480-boop.github.io/personal-website/en/about.html</loc><xhtml:link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/fa/about.html"/><xhtml:link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/about.html"/></url>
+<url><loc>https://hashemiamir480-boop.github.io/personal-website/fa/skills.html</loc><xhtml:link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/fa/skills.html"/><xhtml:link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/skills.html"/></url>
+<url><loc>https://hashemiamir480-boop.github.io/personal-website/en/skills.html</loc><xhtml:link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/fa/skills.html"/><xhtml:link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/skills.html"/></url>
+<url><loc>https://hashemiamir480-boop.github.io/personal-website/fa/courses.html</loc><xhtml:link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/fa/courses.html"/><xhtml:link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/courses.html"/></url>
+<url><loc>https://hashemiamir480-boop.github.io/personal-website/en/courses.html</loc><xhtml:link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/fa/courses.html"/><xhtml:link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/courses.html"/></url>
+<url><loc>https://hashemiamir480-boop.github.io/personal-website/fa/projects.html</loc><xhtml:link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/fa/projects.html"/><xhtml:link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/projects.html"/></url>
+<url><loc>https://hashemiamir480-boop.github.io/personal-website/en/projects.html</loc><xhtml:link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/fa/projects.html"/><xhtml:link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/projects.html"/></url>
+<url><loc>https://hashemiamir480-boop.github.io/personal-website/fa/contact.html</loc><xhtml:link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/fa/contact.html"/><xhtml:link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/contact.html"/></url>
+<url><loc>https://hashemiamir480-boop.github.io/personal-website/en/contact.html</loc><xhtml:link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/fa/contact.html"/><xhtml:link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/contact.html"/></url>
 </urlset>

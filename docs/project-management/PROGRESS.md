@@ -118,3 +118,14 @@
 
 
 | 2026-12-19 | Reconciled contradictory planning instructions before PR review | docs/project-management/MASTER_PLAN.md, docs/project-management/TASKS.md | Removed the obsolete anchor-only/avoid-duplicate-pages direction; the authoritative scope now consistently requires ten standalone localized destination pages while preserving homepage sections. | Documentation-only correction on PR #2 branch. Implementation and CI for the website rollout remain pending; no merge performed. | COMPLETED |
+
+
+## 2026-12-19 — Ten standalone bilingual destinations
+
+- Baseline inspected at main HEAD 5a9e469fd1ef0fc578e7a62f7e9944b7276f7e32: repository tree, master plan/task/progress docs, six existing localized pages, shared stylesheet, validator, sitemap, robots, root redirect, assets, and Actions workflow.
+- Existing homepage sections were preserved; only primary navigation was updated.
+- Added fa/en Skills, Courses, and Contact documents. Existing About and Projects pages remain in place.
+- Skills content is based on existing approved site descriptions; no proficiency ratings or new credentials were added.
+- Course list carries forward the existing nine completed and three planned entries. MCSA 2025 is explicitly a five-course training package, not an official vendor certification. No certificate downloads were added.
+- Contact pages reuse currently published email, LinkedIn, Telegram, WhatsApp, Instagram, and vCard details.
+- Added equivalent-page language switching, active navigation, SEO metadata, and reciprocal sitemap entries. Static validator coverage and CI follow-up pending.
