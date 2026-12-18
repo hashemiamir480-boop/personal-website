@@ -88,3 +88,24 @@ Branch: main
 - [COMPLETED] Prevent Escape from moving focus to a hidden mobile-menu button when the menu is already closed.
 
 - [COMPLETED] Add CI coverage for Escape-key handling so focus is returned only when the navigation menu was open.
+
+
+## Current objective — launch the five bilingual navigation destinations
+- [IN PROGRESS] Audit and complete the five primary navigation destinations in Persian and English: About, Skills, Courses/Training, Portfolio, and Contact.
+- [PENDING] Confirm the five destinations are present in the primary navigation on both localized homepages and both standalone secondary pages.
+- [PENDING] Align Persian and English labels and section targets. Persian Courses currently targets `#certs`; English currently uses `#training`. Select and apply one consistent semantic anchor strategy without breaking existing inbound links or content.
+- [PENDING] Ensure About and Portfolio resolve to their localized standalone pages, while Skills, Courses/Training, and Contact resolve to the intended homepage sections.
+- [PENDING] Verify language-switch links, relative paths, mobile navigation, no-JavaScript fallback, and keyboard behavior across all four localized pages.
+- [PENDING] Run `python scripts/validate_site.py`, review all affected links/IDs and the final diff, then confirm the GitHub Actions validation workflow passes.
+- [PENDING] Verify the GitHub Pages deployment for the merged commit before declaring the rollout publicly live.
+
+### Scope decision
+The supplied URLs define five navigation destinations, not five separate HTML documents: About and Portfolio are standalone pages; Skills, Courses, and Contact are anchored sections on the localized homepage. Preserve this architecture and avoid unnecessary duplicate pages.
+
+### Acceptance criteria
+1. Both Persian and English homepages expose all five destinations in the primary navigation.
+2. Both Persian and English About and Portfolio pages expose the same five destinations and a working language switch.
+3. All five destinations resolve to the correct localized content with no broken fragments or 404s.
+4. Course section naming/anchors are consistent across languages, with compatibility preserved for existing links where practical.
+5. Existing visual identity, verified biography facts, resume/contact actions, accessibility behavior, and responsive navigation remain intact.
+6. Static validator and CI pass; deployment is checked after merge.
