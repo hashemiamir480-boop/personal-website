@@ -58,9 +58,9 @@ Branch: main
 - [COMPLETED] Reconciled the live main branch and previous checkpoint; starting HEAD `a0da4ea23134e0afee64d0f87ce170cdb53a3353`.
 - [COMPLETED] Strengthen static QA for reciprocal fa/en metadata, sitemap language alternates, and homepage navigation reachability.
 - [COMPLETED] Remove unverified task-level details from the Delta project description; retain only the confirmed project scope and scale.
-- [IN PROGRESS] Run CI on latest performance and validator changes, fix regressions, and verify deployment.
+- [IN PROGRESS] Latest HEAD `0d6e29da0996d8de9989cea86c4fe2e124b574d1`; static checks run 50377015870 and Pages run 50377013650 are queued. Previous validator batch passed run 50376889042 on commit 1911f3a.
 - [COMPLETED] Review navigation links and mobile menu hooks across all six localized pages; confirmed both language homepages reach About and Projects and each page includes Escape/outside-click menu handling.
-- [IN PROGRESS] Extend HTML validation to enforce RTL/LTR direction and one primary H1 per localized page.
+- [COMPLETED] Extend HTML validation to enforce RTL/LTR direction and one primary H1 per localized page.
 - [BLOCKED] Browser screenshots, real-device tests, and Lighthouse remain unavailable without a browser runtime.
 
 - [COMPLETED] Add intrinsic 640×640 dimensions to the high-priority profile image to reserve its layout space and reduce image-related layout shift.

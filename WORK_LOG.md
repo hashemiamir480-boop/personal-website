@@ -82,3 +82,5 @@
 | 23:4x +03:30 | Reduced profile-image layout-shift risk | fa/index.html, en/index.html | Added measured intrinsic width and height attributes (640 × 640) to both above-the-fold profile images | Dimensions match previously inspected JPEG metadata; CI pending | COMPLETED |
 
 | 23:5x +03:30 | Expanded semantic HTML checks | scripts/validate_site.py | Added checks for language-direction correctness and exactly one primary H1 on each localized content page | Pending CI run 50376945724 is still running against the preceding validator batch | IN PROGRESS |
+
+| Not captured | Checkpoint before ending this execution | AUTONOMOUS_TASKS.md, WORK_LOG.md | Recorded latest HEAD 0d6e29da0996d8de9989cea86c4fe2e124b574d1; validator run 50377015870 and Pages run 50377013650 queued at inspection; preceding static validation run 50376889042 passed | Do not claim latest commit deployed until its Pages run succeeds | CHECKPOINT |
