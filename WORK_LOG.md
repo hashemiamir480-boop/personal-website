@@ -43,3 +43,7 @@
 
 | 2026-12-18 19:30 UTC | Improved mobile menu keyboard and pointer behavior | fa/index.html, en/index.html, fa/about.html, en/about.html | Added Escape-key closing with focus return and outside-click closing; navigation links also close the menu | Static source review; automated CI run queued for latest commit | COMPLETED |
 | 2026-12-18 19:30 UTC | Final static and security checks | All four content pages, root redirect, 404.html, css/style.css | Confirmed unique IDs, balanced HTML tags, valid JSON-LD, resolved local paths/fragments, alt text, secure external target links, CSS brace balance | CI run 10 passed before latest menu updates; run 17 queued after latest page updates | IN PROGRESS |
+
+| 2026-12-18 19:31 UTC | Added reciprocal language alternates for both About pages in sitemap | sitemap.xml | Persian and English About URLs now both declare reciprocal fa/en alternates | XML parsing and GitHub Actions run 20 passed | COMPLETED |
+| 2026-12-18 19:31 UTC | Verified mobile menu enhancement and static validation | fa/index.html, en/index.html, fa/about.html, en/about.html, scripts/validate_site.py | Latest static validator completed successfully after Escape/outside-click menu behavior and expanded metadata checks | GitHub Actions run 20, head 9eb47e03, success | COMPLETED |
+| 2026-12-18 19:31 UTC | Checked current Pages publication queue | GitHub Actions | Latest Pages build for sitemap update was queued | Run 105, head 9eb47e03; final publication still to be confirmed | IN PROGRESS |
