@@ -23,8 +23,8 @@ Branch: main
 - [COMPLETED] Run static source QA: HTML tag nesting, unique IDs, in-page anchors, local file references, JSON-LD syntax, sitemap coverage, CSS brace balance, accessibility hooks, and factual-content assertions.
 
 ## In progress
-- [COMPLETED] Verify the static validation workflow: GitHub Actions run 1 passed and reported `Static site validation passed: 6 HTML pages checked`.
-- [IN PROGRESS] Verify the latest GitHub Pages deployment for the current `main` commit; run 89 is in progress.
+- [COMPLETED] Verify static validation workflow: GitHub Actions run 8 passed after expanding checks for language attributes, titles, meta descriptions, image alt text, local paths, JSON-LD, sitemap targets, robots, and CSS.
+- [IN PROGRESS] Verify GitHub Pages deployment after the latest homepage performance metadata changes.
 - [BLOCKED] Perform actual browser rendering, responsive viewport screenshots, keyboard interaction tests, and Lighthouse audits; no browser automation or visual inspection runtime is available in this execution session.
 
 ## Next priorities
