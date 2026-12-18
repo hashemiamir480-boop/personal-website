@@ -1,7 +1,7 @@
 # Autonomous Website Development Tasks
 
-Last reviewed: 2026-12-18
-Branch: main
+Last reviewed: 2026-12-19
+Branch: docs/plan-bilingual-navigation-pages
 
 ## Completed
 - [COMPLETED] Audit repository structure, root redirect, Persian and English homepages, both About pages, shared CSS, SEO files, and key assets.
@@ -48,7 +48,7 @@ Branch: main
 - [COMPLETED] Add both portfolio URLs to the sitemap with reciprocal fa/en hreflang.
 
 ## New priorities
-- [HIGH] Review whether further standalone pages add value beyond the existing homepage sections; do not duplicate content without verified depth.
+- [SUPERSEDED] Earlier suggestion to avoid additional standalone pages is obsolete. The approved scope requires five standalone destination pages per language (ten total); follow the current objective and acceptance criteria below.
 - [MEDIUM] Inspect image dimensions and compression to identify safe performance improvements.
 - [MEDIUM] Extend automated checks for reciprocal language alternates and public-page navigation reachability.
 - [BLOCKED] Browser screenshots, real-device responsive review, interactive keyboard testing, and Lighthouse audits remain unavailable in this execution environment.
