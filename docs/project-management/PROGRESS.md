@@ -115,3 +115,6 @@
 |---|---|---|---|---|---|
 | Not available | Corrected the page architecture requirement after explicit clarification | MASTER_PLAN.md, TASKS.md | The five destinations must each be separate standalone HTML pages in both languages (ten localized destination pages total). Homepage sections must remain intact and are not substitutes for standalone pages. | Planning clarification only; no website implementation has been performed. | COMPLETED |
 | Not available | Revised implementation scope and acceptance criteria | MASTER_PLAN.md, TASKS.md | Added creation of fa/en skills.html, courses.html, and contact.html; retain existing About and Projects pages; update navigation, sitemap, metadata, and validation. | Documentation PR #2 amended; implementation remains pending. | IN PROGRESS |
+
+
+| 2026-12-19 | Reconciled contradictory planning instructions before PR review | docs/project-management/MASTER_PLAN.md, docs/project-management/TASKS.md | Removed the obsolete anchor-only/avoid-duplicate-pages direction; the authoritative scope now consistently requires ten standalone localized destination pages while preserving homepage sections. | Documentation-only correction on PR #2 branch. Implementation and CI for the website rollout remain pending; no merge performed. | COMPLETED |
