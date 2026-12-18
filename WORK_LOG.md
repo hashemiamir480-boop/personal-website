@@ -53,3 +53,5 @@
 
 | 2026-12-18 19:33 UTC | Verified final GitHub Pages publication | GitHub Actions | Final repository state including task tracker and work log was built and deployed successfully | Run 108 / commit 4d1ba204: build, report-build-status, and deploy jobs all succeeded | COMPLETED |
 | 2026-12-18 19:33 UTC | Verified final automated quality gate | .github/workflows/validate-site.yml | Static site validation passed on the same final repository commit | Run 23 / commit 4d1ba204: success | COMPLETED |
+
+| 2026-12-18 19:34 UTC | Improved mobile menu keyboard focus order | fa/index.html, en/index.html, fa/about.html, en/about.html | Opening the mobile menu now focuses its first link; Escape returns focus to the toggle; same-page navigation transfers focus to its target | Static assertions passed for all four pages; browser interaction test remains unavailable | COMPLETED |

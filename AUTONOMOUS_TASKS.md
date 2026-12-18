@@ -13,7 +13,7 @@ Branch: main
 - [COMPLETED] Preserve K20 as internship experience and avoid implying an employment duration.
 - [COMPLETED] Add canonical URLs, reciprocal hreflang, Open Graph, Twitter card metadata, and Person JSON-LD to the appropriate pages.
 - [COMPLETED] Add robots.txt and a sitemap covering all four public content pages.
-- [COMPLETED] Improve mobile navigation semantics, close-on-navigation behavior, Escape-key closing with focus return, and outside-click closing.
+- [COMPLETED] Improve mobile navigation semantics, first-link focus on open, Escape-key closing with focus return, outside-click closing, and focus transfer to in-page targets.
 - [COMPLETED] Add keyboard focus styling, skip navigation, and reduced-motion support.
 - [COMPLETED] Add branded SVG favicon and apply it across all site pages.
 - [COMPLETED] Add a bilingual custom 404 page.
