@@ -13,3 +13,10 @@
 - No local browser rendering, Lighthouse, or HTML validator has been run in this environment.
 - Existing PDF/image assets were not exhaustively inventoried through a repository tree API in this pass.
 - All timestamps are omitted where an actual clock value was not available.
+
+| Not available | Corrected Persian experience statistic; added metadata and reciprocal language references | fa/index.html, en/index.html | Persian/English SEO metadata aligned; unsupported duration implication removed | Static assertions passed | COMPLETED |
+| Not available | Improved mobile menu accessibility and behavior | fa/index.html, en/index.html, fa/about.html | Added aria-controls/aria-expanded, labels, and close-on-link behavior | Static source checks passed; no browser interaction test available | COMPLETED |
+| Not available | Added accessibility safeguards | css/style.css | Added :focus-visible and prefers-reduced-motion rules | Static source check passed | COMPLETED |
+| Not available | Added crawler discovery files | robots.txt, sitemap.xml | Sitemap includes Persian and English homepages plus Persian About page | File presence and content checked | COMPLETED |
+| Not available | Verified key asset targets in repository directories | images/profile.jpg, fa/Resume.pdf, en/Amir_Ahmad_Hashemi_CV.pdf | Portrait and both resume PDFs exist at referenced paths | GitHub Contents API directory listing | COMPLETED |
+| Not available | Ran static QA assertions | fa/index.html, en/index.html, fa/about.html, css/style.css, robots.txt, sitemap.xml | All 10 source-level checks passed | Does not replace browser, Lighthouse, or deployed-site tests | COMPLETED |
