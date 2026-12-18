@@ -11,11 +11,17 @@ Branch: main
 - [COMPLETED] Identify accessibility improvements: mobile menu lacks expanded-state semantics and shared stylesheet lacks explicit focus-visible and reduced-motion safeguards.
 
 ## In progress
-- [IN PROGRESS] Correct factual presentation and align Persian/English experience descriptions.
-- [PENDING] Improve metadata, language alternates, and search-engine discovery files.
-- [PENDING] Improve keyboard navigation, mobile menu semantics, and reduced-motion behavior.
-- [PENDING] Run static consistency checks for links, anchors, asset paths, and HTML structure.
-- [PENDING] Verify all changes are committed and inspect deployment status where available.
+- [IN PROGRESS] Perform deeper browser-level responsive and visual QA; browser automation is not available in the current connector session.
+- [PENDING] Review structured data opportunities without inventing credentials or employment history.
+
+## Completed
+- [COMPLETED] Replace unsupported Persian "work experience" duration-style statistic with a factual "practical experience and internship" label.
+- [COMPLETED] Add Persian page description, author, canonical URL, and bilingual hreflang metadata.
+- [COMPLETED] Correct English-to-Persian language switch and hreflang target to the actual /fa/ page.
+- [COMPLETED] Add accessible mobile menu labels, controls, expanded state, and automatic close-on-navigation across the Persian homepage, English homepage, and About page.
+- [COMPLETED] Add visible keyboard focus styling and reduced-motion safeguards to shared CSS.
+- [COMPLETED] Add robots.txt and bilingual sitemap.xml.
+- [COMPLETED] Run static assertions for metadata, navigation state, reduced motion, sitemap, and factual claim removal.
 
 ## Backlog
 - [PENDING] Review image dimensions, formats, and compression; do not replace the owner's portrait without a verified source.
