@@ -13,7 +13,7 @@ Branch: main
 - [COMPLETED] Preserve K20 as internship experience and avoid implying an employment duration.
 - [COMPLETED] Add canonical URLs, reciprocal hreflang, Open Graph, Twitter card metadata, and Person JSON-LD to the appropriate pages.
 - [COMPLETED] Add robots.txt and a sitemap covering all four public content pages.
-- [COMPLETED] Improve mobile navigation semantics and close-on-navigation behavior.
+- [COMPLETED] Improve mobile navigation semantics, close-on-navigation behavior, Escape-key closing with focus return, and outside-click closing.
 - [COMPLETED] Add keyboard focus styling, skip navigation, and reduced-motion support.
 - [COMPLETED] Add branded SVG favicon and apply it across all site pages.
 - [COMPLETED] Add a bilingual custom 404 page.
@@ -24,7 +24,7 @@ Branch: main
 
 ## In progress
 - [COMPLETED] Verify static validation workflow: GitHub Actions run 8 passed after expanding checks for language attributes, titles, meta descriptions, image alt text, local paths, JSON-LD, sitemap targets, robots, and CSS.
-- [IN PROGRESS] Verify GitHub Pages deployment after the latest homepage performance metadata changes.
+- [IN PROGRESS] Verify GitHub Pages deployment after the latest navigation and homepage performance updates.
 - [BLOCKED] Perform actual browser rendering, responsive viewport screenshots, keyboard interaction tests, and Lighthouse audits; no browser automation or visual inspection runtime is available in this execution session.
 
 ## Next priorities
