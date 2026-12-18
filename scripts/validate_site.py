@@ -24,9 +24,21 @@ class PageParser(HTMLParser):
         self.ids: set[str] = set()
         self.references: list[str] = []
         self.jsonld_buffer: list[str] | None = None
+        self.html_lang: str | None = None
+        self.has_title = False
+        self.has_description = False
+        self.in_title = False
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == "html":
+            self.html_lang = attrs.get("lang")
+        if tag == "title":
+            self.in_title = True
+        if tag == "meta" and attrs.get("name", "").lower() == "description" and attrs.get("content", "").strip():
+            self.has_description = True
+        if tag == "img" and not attrs.get("alt", "").strip():
+            errors.append(f"{self.path}: image is missing meaningful alt text")
         if tag not in VOID:
             self.stack.append(tag)
         element_id = attrs.get("id")
@@ -49,8 +61,12 @@ class PageParser(HTMLParser):
     def handle_data(self, data):
         if self.jsonld_buffer is not None:
             self.jsonld_buffer.append(data)
+        if self.in_title and data.strip():
+            self.has_title = True
 
     def handle_endtag(self, tag):
+        if tag == "title":
+            self.in_title = False
         if tag == "script" and self.jsonld_buffer is not None:
             raw = "".join(self.jsonld_buffer).strip()
             try:
@@ -108,6 +124,13 @@ def main() -> int:
             errors.append(f"{page.relative_to(ROOT)}: HTML parse error: {exc}")
         if parser.stack:
             errors.append(f"{page.relative_to(ROOT)}: unclosed tags: {', '.join(parser.stack)}")
+        relative_page = page.relative_to(ROOT).as_posix()
+        if not parser.html_lang:
+            errors.append(f"{relative_page}: missing html lang attribute")
+        if not parser.has_title:
+            errors.append(f"{relative_page}: missing page title")
+        if relative_page != "404.html" and not parser.has_description:
+            errors.append(f"{relative_page}: missing meta description")
         parsed[page.resolve()] = parser
 
     for page, parser in parsed.items():
@@ -126,7 +149,20 @@ def main() -> int:
     sitemap = ROOT / "sitemap.xml"
     if sitemap.exists():
         try:
-            ET.parse(sitemap)
+            sitemap_root = ET.parse(sitemap).getroot()
+            for item in sitemap_root.findall(".//{*}loc"):
+                location = item.text or ""
+                url_path = unquote(urlsplit(location).path)
+                prefix = "/personal-website/"
+                if url_path.startswith(prefix):
+                    url_path = url_path[len(prefix):]
+                else:
+                    url_path = url_path.lstrip("/")
+                target = ROOT / url_path
+                if url_path.endswith("/") or not url_path:
+                    target = target / "index.html"
+                if not target.is_file():
+                    errors.append(f"sitemap.xml: listed page does not exist: {location}")
         except ET.ParseError as exc:
             errors.append(f"sitemap.xml: invalid XML: {exc}")
     else:
