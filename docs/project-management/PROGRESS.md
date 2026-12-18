@@ -129,3 +129,14 @@
 - Course list carries forward the existing nine completed and three planned entries. MCSA 2025 is explicitly a five-course training package, not an official vendor certification. No certificate downloads were added.
 - Contact pages reuse currently published email, LinkedIn, Telegram, WhatsApp, Instagram, and vCard details.
 - Added equivalent-page language switching, active navigation, SEO metadata, and reciprocal sitemap entries. Static validator coverage and CI follow-up pending.
+
+
+## Final QA checkpoint — 2026-12-19
+- Reviewed the full branch diff against main. Confirmed both homepages are byte-for-byte unchanged outside their primary navigation blocks.
+- Confirmed existing About and Projects page content is unchanged outside navigation and menu-script updates; each retains one header and one navigation landmark.
+- Confirmed all twelve localized documents (two homepages plus ten destination pages) have one H1, one main landmark, correct language/direction, canonical URL, reciprocal language alternates, full five-destination navigation, no-JS state, and social metadata through source-level assertions.
+- Confirmed sitemap contains all twelve localized URLs.
+- GitHub Actions run 50392926525 — Static site checks — succeeded, including the exact command `python scripts/validate_site.py`.
+- PR #3: https://github.com/hashemiamir480-boop/personal-website/pull/3; branch `feat/ten-bilingual-standalone-pages`; latest implementation commit at review time `0d1e13978b96b31d187a723c8405fed10aeffdd5`. PR is open and unmerged.
+- Production Pages deployment has not been run for this branch because the PR is intentionally unmerged. Existing main deployment is separate and does not include these proposed changes.
+- Local shell clone was unavailable because github.com DNS resolution is blocked in this runtime; CI executed the validator successfully.

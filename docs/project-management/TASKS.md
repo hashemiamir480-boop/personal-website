@@ -117,3 +117,11 @@ The product owner explicitly requires five separate HTML pages per language (ten
 - [COMPLETED] Created Persian and English Skills, Courses, and Contact standalone pages; updated existing About and Projects navigation and both homepage navigation bars.
 - [COMPLETED] Added equivalent-page language switching, per-page canonical/hreflang/social metadata, and sitemap entries for all twelve localized URLs (homepages plus ten destinations).
 - [IN PROGRESS] Extend and run static validation; verify CI and review the complete pull-request diff.
+
+## Ten-page rollout — final status
+- [COMPLETED] All five standalone destinations exist in both languages: About, Skills, Courses, Projects, and Contact.
+- [COMPLETED] All ten destination pages and both homepages expose the five destination links and equivalent-page language switching.
+- [COMPLETED] Canonical URLs, reciprocal hreflang, Open Graph/Twitter metadata, and sitemap coverage are validated.
+- [COMPLETED] Static validator passed in GitHub Actions run 50392926525 for PR #3 (commit 0d1e13978b96b31d187a723c8405fed10aeffdd5).
+- [BLOCKED] Browser screenshots, real-device keyboard/screen-reader testing, and Lighthouse require a browser runtime; none is claimed.
+- [PENDING REVIEW] PR #3 remains open and unmerged by design.
