@@ -300,3 +300,7 @@
 }
 .contact-card-action{padding:16px 0;border-bottom:1px solid var(--border);}
 .contact-card-action .btn{min-height:44px;}
+
+
+/* Shared standalone destination pages */
+.standalone{padding:145px 0 90px;min-height:calc(100vh - 90px)}.standalone .wrap{max-width:1000px}.standalone h1{font-size:clamp(34px,5vw,52px);line-height:1.4;margin:12px 0 18px}.standalone .intro{max-width:780px;color:var(--text-dim);font-size:17px;margin-bottom:42px}.content-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.content-card{min-width:0;background:var(--panel);border:1px solid var(--border);padding:clamp(22px,3vw,34px);box-shadow:var(--shadow)}.content-card h2{font-size:21px;margin:0 0 12px}.content-card p{color:var(--text-dim);line-height:2}.content-card .tag-row{margin-top:16px}.standalone .cert-track{margin-top:28px}.standalone .contact-list{max-width:720px;margin:20px 0;text-align:start}.standalone .contact-item a{overflow-wrap:anywhere}.standalone .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.standalone .note{border-inline-start:2px solid var(--accent);background:var(--accent-soft);padding:14px;color:var(--text-dim)}@media(max-width:860px){.standalone{padding-top:120px}.content-grid{grid-template-columns:1fr}}@media(max-width:480px){.standalone .actions .btn{width:100%;justify-content:center}}
