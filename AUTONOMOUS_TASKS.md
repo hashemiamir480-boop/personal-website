@@ -56,7 +56,8 @@ Branch: main
 
 ## 2026-12-18 continuation
 - [COMPLETED] Reconciled the live main branch and previous checkpoint; starting HEAD `a0da4ea23134e0afee64d0f87ce170cdb53a3353`.
-- [IN PROGRESS] Strengthen static QA for reciprocal fa/en metadata, sitemap language alternates, and homepage navigation reachability.
+- [COMPLETED] Strengthen static QA for reciprocal fa/en metadata, sitemap language alternates, and homepage navigation reachability.
+- [COMPLETED] Remove unverified task-level details from the Delta project description; retain only the confirmed project scope and scale.
 - [PENDING] Run CI, fix regressions, and verify deployment.
 - [PENDING] Review shared page behavior and navigation consistency.
 - [BLOCKED] Browser screenshots, real-device tests, and Lighthouse remain unavailable without a browser runtime.

@@ -76,3 +76,5 @@
 |---|---|---|---|---|---|
 | 23:4x +03:30 | Reconciled live main branch and checkpoint docs | AUTONOMOUS_TASKS.md, WORK_LOG.md, SITE_MAINTENANCE.md, repository tree | Confirmed starting HEAD a0da4ea23134e0afee64d0f87ce170cdb53a3353; prior portfolio pages preserved | GitHub API read; no duplicate implementation | COMPLETED |
 | 23:4x +03:30 | Extended static validator | scripts/validate_site.py | Added checks for reciprocal language alternates, sitemap alternate targets, and localized page reachability | CI validation pending | IN PROGRESS |
+
+| 23:4x +03:30 | Factual-content audit of new portfolio pages | fa/projects.html, en/projects.html | Removed specific task claims that were not independently confirmed; retained verified network setup, approximate device count, and internship classification | Source diff reviewed; CI run on next commit | COMPLETED |
