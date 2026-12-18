@@ -4,36 +4,38 @@ Last reviewed: 2026-12-18
 Branch: main
 
 ## Completed
-- [COMPLETED] Inspect repository metadata and confirm public GitHub Pages repository.
-- [COMPLETED] Inspect root redirect, Persian homepage, English homepage, shared stylesheet, and Persian About page.
-- [COMPLETED] Identify high-impact content accuracy issue: Persian homepage displayed an unsupported "2 years/work experience" statistic.
-- [COMPLETED] Identify SEO gap: no robots.txt or sitemap.xml currently exists.
-- [COMPLETED] Identify accessibility improvements: mobile menu lacks expanded-state semantics and shared stylesheet lacks explicit focus-visible and reduced-motion safeguards.
+- [COMPLETED] Audit repository structure, root redirect, Persian and English homepages, both About pages, shared CSS, SEO files, and key assets.
+- [COMPLETED] Add and maintain reciprocal Persian/English About pages with correct RTL/LTR direction and language switching.
+- [COMPLETED] Align English and Persian profile claims with verified information; remove the unverified personal home-lab entry and unverified English proficiency level.
+- [COMPLETED] Clarify that MCSA 2025 is a five-course training package, not an official Microsoft MCSA certification.
+- [COMPLETED] Replace misleading Persian certificate wording with training/course terminology.
+- [COMPLETED] Clarify the Delta Engineering project as a small office network for approximately 15 computers and 3 cameras.
+- [COMPLETED] Preserve K20 as internship experience and avoid implying an employment duration.
+- [COMPLETED] Add canonical URLs, reciprocal hreflang, Open Graph, Twitter card metadata, and Person JSON-LD to the appropriate pages.
+- [COMPLETED] Add robots.txt and a sitemap covering all four public content pages.
+- [COMPLETED] Improve mobile navigation semantics and close-on-navigation behavior.
+- [COMPLETED] Add keyboard focus styling, skip navigation, and reduced-motion support.
+- [COMPLETED] Add branded SVG favicon and apply it across all site pages.
+- [COMPLETED] Add a bilingual custom 404 page.
+- [COMPLETED] Add SITE_MAINTENANCE.md with content, deployment, SEO, and safety guidance.
+- [COMPLETED] Add a dependency-free Python static validator and GitHub Actions workflow for future pushes and pull requests.
+- [COMPLETED] Verify referenced resume PDFs and profile image exist through GitHub repository directory listings.
+- [COMPLETED] Run static source QA: HTML tag nesting, unique IDs, in-page anchors, local file references, JSON-LD syntax, sitemap coverage, CSS brace balance, accessibility hooks, and factual-content assertions.
 
 ## In progress
-- [IN PROGRESS] Perform deeper browser-level responsive and visual QA; browser automation is not available in the current connector session.
-- [PENDING] Review structured data opportunities without inventing credentials or employment history.
-- [COMPLETED] Add skip-to-main-content links to all three primary content pages.
+- [IN PROGRESS] Verify the newly added CI workflow and the latest GitHub Pages deployment result.
+- [BLOCKED] Perform actual browser rendering, responsive viewport screenshots, keyboard interaction tests, and Lighthouse audits; no browser automation or visual inspection runtime is available in this execution session.
 
-## Completed
-- [COMPLETED] Replace unsupported Persian "work experience" duration-style statistic with a factual "practical experience and internship" label.
-- [COMPLETED] Add Persian page description, author, canonical URL, and bilingual hreflang metadata.
-- [COMPLETED] Correct English-to-Persian language switch and hreflang target to the actual /fa/ page.
-- [COMPLETED] Add accessible mobile menu labels, controls, expanded state, and automatic close-on-navigation across the Persian homepage, English homepage, and About page.
-- [COMPLETED] Add visible keyboard focus styling and reduced-motion safeguards to shared CSS.
-- [COMPLETED] Add robots.txt and bilingual sitemap.xml.
-- [COMPLETED] Run static assertions for metadata, navigation state, reduced motion, sitemap, and factual claim removal.
-
-## Backlog
-- [PENDING] Review image dimensions, formats, and compression; do not replace the owner's portrait without a verified source.
-- [PENDING] Audit resume download targets and ensure labels match the actual repository assets.
-- [PENDING] Review structured data opportunities without inventing credentials or employment history.
-- [PENDING] Review cross-language content parity and responsive layout edge cases.
-- [PENDING] Add a concise project maintenance guide if it improves future maintainability.
+## Next priorities
+- [PENDING] Run and refine scripts/validate_site.py based on the first GitHub Actions result.
+- [PENDING] Inspect image dimensions and compression; preserve the original portrait unless a safe optimization is proven.
+- [PENDING] Perform visual review at narrow mobile, tablet, laptop, and wide desktop breakpoints when a browser runtime is available.
+- [PENDING] Evaluate additional performance improvements only after measuring the current site.
+- [PENDING] Reassess SEO metadata and sitemap after deployment is confirmed.
 
 ## Guardrails
 - Preserve the existing dark/gold visual identity.
-- Do not invent dates, credentials, employment duration, proficiency levels, or project outcomes.
-- Preserve contact details and existing user-approved facts.
+- Do not invent dates, credentials, employment duration, job titles, language proficiency, or project outcomes.
+- Preserve contact details and user-approved facts.
 - Do not delete existing assets or rewrite unrelated content.
-- Commit only changes that have been inspected and validated as far as the available tools permit.
+- Commit only inspected changes and record unavailable tests honestly.
