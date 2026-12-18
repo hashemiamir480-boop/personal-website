@@ -44,3 +44,10 @@ Maintain and steadily improve a bilingual Persian/English personal portfolio web
 
 ## Definition of done
 A task is done only when the intended change exists, relevant automated checks pass, the diff has been reviewed, and the task tracker and progress log accurately describe the result.
+
+
+## Current navigation and page rollout
+- The public navigation has five primary destinations in both Persian and English: About, Skills, Courses/Training, Portfolio, and Contact.
+- About and Portfolio are standalone localized HTML pages (`about.html` and `projects.html`). Skills, Courses/Training, and Contact are homepage sections reached by stable in-page anchors; do not create duplicate standalone pages unless the product owner explicitly changes this requirement.
+- Keep the five destinations visible and reachable from the primary navigation on both homepages and both standalone pages, with correct language-specific labels, paths, and RTL/LTR behavior.
+- Treat the first rollout as complete only after the Persian and English navigation destinations are consistent, all links resolve, and static validation plus CI pass.
