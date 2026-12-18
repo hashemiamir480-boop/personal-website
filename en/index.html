@@ -7,7 +7,7 @@
   <meta name="author" content="Amir Ahmad Hashemi">
   <link rel="canonical" href="https://hashemiamir480-boop.github.io/personal-website/en/">
   <link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/">
-  <link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/">
+  <link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/fa/">
   <link rel="alternate" hreflang="x-default" href="https://hashemiamir480-boop.github.io/personal-website/">
   <title>Amir Ahmad Hashemi — Networking &amp; Cybersecurity</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,16 +43,16 @@
 <header class="nav">
   <div class="nav-inner">
     <div class="logo"><span class="dot"></span> A.HASHEMI</div>
-    <nav class="links">
+    <nav class="links" id="primary-navigation" aria-label="Primary navigation">
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
       <a href="#training">Training</a>
       <a href="#projects">Experience</a>
       <a href="#contact">Contact</a>
-      <a href="../" class="lang-link" lang="fa" hreflang="fa">FA</a>
+      <a href="../fa/" class="lang-link" lang="fa" hreflang="fa">FA</a>
     </nav>
     <a href="#contact" class="nav-cta">Get in Touch</a>
-    <button class="menu-btn" aria-label="Toggle navigation" onclick="document.querySelector('nav.links').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <button class="menu-btn" type="button" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false" onclick="togglePrimaryNavigation(this)"><span></span><span></span><span></span></button>
   </div>
 </header>
 
@@ -270,5 +270,6 @@
 
 <footer>© 2026 Amir Ahmad Hashemi</footer>
 
+<script>function togglePrimaryNavigation(button){const nav=document.getElementById(button.getAttribute("aria-controls"));const isOpen=nav.classList.toggle("open");button.setAttribute("aria-expanded",String(isOpen));}document.querySelectorAll("#primary-navigation a").forEach(link=>link.addEventListener("click",()=>{const nav=document.getElementById("primary-navigation");const button=document.querySelector(".menu-btn");nav.classList.remove("open");if(button)button.setAttribute("aria-expanded","false");}));</script>
 </body>
 </html>
