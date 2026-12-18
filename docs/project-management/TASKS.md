@@ -90,22 +90,25 @@ Branch: main
 - [COMPLETED] Add CI coverage for Escape-key handling so focus is returned only when the navigation menu was open.
 
 
-## Current objective — launch the five bilingual navigation destinations
-- [IN PROGRESS] Audit and complete the five primary navigation destinations in Persian and English: About, Skills, Courses/Training, Portfolio, and Contact.
-- [PENDING] Confirm the five destinations are present in the primary navigation on both localized homepages and both standalone secondary pages.
-- [PENDING] Align Persian and English labels and section targets. Persian Courses currently targets `#certs`; English currently uses `#training`. Select and apply one consistent semantic anchor strategy without breaking existing inbound links or content.
-- [PENDING] Ensure About and Portfolio resolve to their localized standalone pages, while Skills, Courses/Training, and Contact resolve to the intended homepage sections.
-- [PENDING] Verify language-switch links, relative paths, mobile navigation, no-JavaScript fallback, and keyboard behavior across all four localized pages.
-- [PENDING] Run `python scripts/validate_site.py`, review all affected links/IDs and the final diff, then confirm the GitHub Actions validation workflow passes.
-- [PENDING] Verify the GitHub Pages deployment for the merged commit before declaring the rollout publicly live.
+## Current objective — create five standalone bilingual destination pages
+- [IN PROGRESS] Build five distinct standalone HTML pages in Persian and English: About, Skills, Courses/Training, Portfolio, and Contact.
+- [PENDING] Preserve existing `fa/about.html`, `en/about.html`, `fa/projects.html`, and `en/projects.html`; create `skills.html`, `courses.html`, and `contact.html` in both language directories.
+- [PENDING] Populate Skills and Courses pages using only verified information already present in the site/resume and approved project context. Do not invent skills, levels, certificates, course details, or dates.
+- [PENDING] Create dedicated Contact pages with the existing approved contact methods and working Telegram, WhatsApp, LinkedIn, email, and vCard actions where those details are already available.
+- [PENDING] Add consistent navigation and reciprocal language switching across all ten localized destination pages.
+- [PENDING] Update homepage navigation to link to the new standalone pages, without replacing, deleting, or converting existing homepage sections. The homepage content must otherwise remain intact.
+- [PENDING] Update sitemap.xml, canonical URLs, hreflang, Open Graph/Twitter metadata, and static validator coverage for all ten destination pages.
+- [PENDING] Verify paths, internal links, responsive/mobile navigation, no-JavaScript fallback, keyboard accessibility, and RTL/LTR direction.
+- [PENDING] Run `python scripts/validate_site.py`, review the complete diff, and confirm GitHub Actions validation passes.
+- [PENDING] Verify GitHub Pages deployment after merge before declaring the rollout live.
 
 ### Scope decision
-The supplied URLs define five navigation destinations, not five separate HTML documents: About and Portfolio are standalone pages; Skills, Courses, and Contact are anchored sections on the localized homepage. Preserve this architecture and avoid unnecessary duplicate pages.
+The product owner explicitly requires five separate HTML pages per language (ten localized destination documents total). Skills, Courses, and Contact must not remain homepage-section-only destinations. Existing homepage sections may remain as they are; do not remove or rewrite them as part of this mission.
 
 ### Acceptance criteria
-1. Both Persian and English homepages expose all five destinations in the primary navigation.
-2. Both Persian and English About and Portfolio pages expose the same five destinations and a working language switch.
-3. All five destinations resolve to the correct localized content with no broken fragments or 404s.
-4. Course section naming/anchors are consistent across languages, with compatibility preserved for existing links where practical.
-5. Existing visual identity, verified biography facts, resume/contact actions, accessibility behavior, and responsive navigation remain intact.
+1. Persian and English each have five distinct destination HTML files: About, Skills, Courses, Portfolio, and Contact.
+2. All ten pages contain consistent localized primary navigation and working reciprocal language switching.
+3. Both homepages link to the five standalone pages; existing homepage content and sections remain intact.
+4. Skills, Courses, and Contact pages contain accurate, verified, useful content with no invented claims.
+5. All pages have correct RTL/LTR, metadata, canonical/hreflang, social previews, sitemap entries, accessibility, and responsive behavior.
 6. Static validator and CI pass; deployment is checked after merge.
