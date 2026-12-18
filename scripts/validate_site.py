@@ -41,6 +41,10 @@ class PageParser(HTMLParser):
             self.html_dir = attrs.get("dir")
         if tag == "h1":
             self.h1_count += 1
+        if tag == "a" and attrs.get("target", "").lower() == "_blank":
+            rel_tokens = set(attrs.get("rel", "").lower().split())
+            if not {"noopener", "noreferrer"}.issubset(rel_tokens):
+                errors.append(f"{self.path}: target=_blank link must include rel=noopener noreferrer")
         if tag == "main":
             self.main_count += 1
             if attrs.get("tabindex") == "-1":
@@ -273,7 +277,7 @@ def main() -> int:
         errors.append("contact.vcf is missing")
     else:
         card = contact_card.read_text(encoding="utf-8")
-        for required in ("BEGIN:VCARD", "VERSION:3.0", "FN:Amir Ahmad Hashemi", "END:VCARD"):
+        for required in ("BEGIN:VCARD", "VERSION:3.0", "FN:Amir Ahmad Hashemi", "EMAIL;TYPE=INTERNET:", "TEL;TYPE=CELL:", "END:VCARD"):
             if required not in card:
                 errors.append(f"contact.vcf: missing {required}")
 

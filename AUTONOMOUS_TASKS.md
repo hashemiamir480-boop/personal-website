@@ -78,3 +78,5 @@ Branch: main
 - [COMPLETED] Make the main landmark focusable on every localized page so skip navigation transfers keyboard focus consistently.
 - [COMPLETED] Add a preconnect hint for the jsDelivr font stylesheet host used by the Persian typography.
 - [COMPLETED] Extend static validation to require a focusable main landmark on each localized page.
+
+- [COMPLETED] Add a static security regression check requiring noopener and noreferrer on all target=_blank links.
