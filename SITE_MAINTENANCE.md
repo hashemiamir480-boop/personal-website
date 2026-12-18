@@ -38,6 +38,7 @@ A static, bilingual personal website hosted with GitHub Pages from the `main` br
 - GitHub Pages is configured to publish from `main` at the repository root.
 - A push to `main` triggers the Pages build and deployment workflow.
 - Check the repository Actions tab after substantial changes. Do not assume a commit is live until the Pages workflow succeeds.
+- The `.github/workflows/validate-site.yml` workflow runs `scripts/validate_site.py` on pushes to `main` and pull requests targeting `main`.
 - GitHub Pages is static hosting; it does not provide a private backend, server-side secrets, or custom response headers through ordinary static files.
 
 ## SEO
