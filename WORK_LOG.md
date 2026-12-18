@@ -99,3 +99,5 @@
 | 2026-12-18 | Main landmark boundary refinement | fa/index.html, en/index.html | Positioned the global copyright footer outside the main content landmark, retaining a single main region for the page content. | Source-level landmark balance assertions; CI pending. | COMPLETED |
 
 | 2026-12-18 | Mobile-menu Escape-key focus correction | All six localized pages | Escape now closes and returns focus only when the mobile navigation is actually open; pressing Escape elsewhere no longer targets a hidden menu button. | Handler source assertions passed; browser keyboard interaction still unavailable. | COMPLETED |
+
+| 2026-12-18 | Escape-key regression test | scripts/validate_site.py | Static validator now checks that localized pages gate Escape handling on the menu's open state. | CI pending. | COMPLETED |

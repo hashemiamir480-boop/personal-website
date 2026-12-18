@@ -161,6 +161,8 @@ def main() -> int:
             source = page.read_text(encoding="utf-8")
             if 'class="no-js"' not in source or 'classList.replace("no-js","js")' not in source:
                 errors.append(f"{relative_page}: missing progressive-enhancement JavaScript state")
+            if 'key==="Escape"&&' not in source or 'classList.contains("open")' not in source:
+                errors.append(f"{relative_page}: Escape handler must act only on an open navigation menu")
             for metadata in ('property="og:title"', 'property="og:description"', 'property="og:url"', 'property="og:image"', 'name="twitter:card"'):
                 if metadata not in source:
                     errors.append(f"{relative_page}: missing social metadata {metadata}")

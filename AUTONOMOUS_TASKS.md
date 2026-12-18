@@ -86,3 +86,5 @@ Branch: main
 - [COMPLETED] Keep the global copyright footer outside the main content landmark while preserving the focusable skip-navigation target.
 
 - [COMPLETED] Prevent Escape from moving focus to a hidden mobile-menu button when the menu is already closed.
+
+- [COMPLETED] Add CI coverage for Escape-key handling so focus is returned only when the navigation menu was open.
