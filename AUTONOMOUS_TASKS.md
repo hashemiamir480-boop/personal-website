@@ -74,3 +74,7 @@ Branch: main
 - [COMPLETED] Add a single semantic main landmark to both homepages and make the skip-link target focusable.
 - [COMPLETED] Mark contact glyph wrappers as decorative and provide an accessible name for the Persian network illustration.
 - [COMPLETED] Extend the validator to require exactly one main landmark on every localized public page.
+
+- [COMPLETED] Make the main landmark focusable on every localized page so skip navigation transfers keyboard focus consistently.
+- [COMPLETED] Add a preconnect hint for the jsDelivr font stylesheet host used by the Persian typography.
+- [COMPLETED] Extend static validation to require a focusable main landmark on each localized page.

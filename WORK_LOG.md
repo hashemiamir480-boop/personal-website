@@ -89,3 +89,5 @@
 | 2026-12-18 | Validator coverage for new progressive-enhancement and contact features | scripts/validate_site.py | Added checks for no-JS state markers, fallback CSS, and required vCard fields. | CI pending. | COMPLETED |
 
 | 2026-12-18 | Semantic landmark and icon accessibility audit | fa/index.html, en/index.html, scripts/validate_site.py | Wrapped homepage content in a main landmark, moved the skip target to that landmark, marked redundant contact icons decorative, and labelled the Persian network SVG. Validator now checks one main landmark on every localized page. | Source-level structure checks and CI pending; screen-reader testing unavailable. | COMPLETED |
+
+| 2026-12-18 | Skip-navigation focus and font connection optimization | All six localized pages, scripts/validate_site.py | Made each main landmark programmatically focusable for keyboard skip navigation and added a preconnect hint for the jsDelivr font host. Validator now guards the focus target. | Source-level assertions and CI pending; no browser timing data available. | COMPLETED |
