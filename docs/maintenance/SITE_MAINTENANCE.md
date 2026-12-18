@@ -3,23 +3,23 @@
 ## Project overview
 A static, bilingual personal website hosted with GitHub Pages from the `main` branch.
 
-## Structure
+## Website structure
 - `index.html` — root redirect to the Persian homepage.
-- `fa/index.html` — Persian homepage.
-- `fa/about.html` — Persian About page.
-- `fa/Resume.pdf` — Persian resume PDF.
-- `en/index.html` — English homepage.
-- `en/about.html` — English About page.
-- `fa/projects.html` — Persian projects and practical experience.
-- `en/projects.html` — English projects and practical experience.
-- `en/Amir_Ahmad_Hashemi_CV.pdf` — English resume PDF.
+- `fa/` — Persian homepage, About page, Projects page, and resume PDF.
+- `en/` — English homepage, About page, Projects page, and resume PDF.
 - `css/style.css` — shared design system and responsive styles.
-- `images/profile.jpg` — profile image.
-- `images/favicon.svg` — site icon.
+- `images/` — profile image and site icons.
+- `contact.vcf` — downloadable contact card.
 - `robots.txt` and `sitemap.xml` — search engine discovery.
 - `404.html` — bilingual not-found page.
-- `AUTONOMOUS_TASKS.md` — prioritized development queue.
-- `WORK_LOG.md` — factual record of changes and checks.
+- `scripts/validate_site.py` — dependency-free static site validator.
+- `.github/workflows/validate-site.yml` — automated validation workflow.
+
+## Project documentation
+- `docs/project-management/MASTER_PLAN.md` — goals, architecture, guardrails, and development protocol.
+- `docs/project-management/TASKS.md` — prioritized development queue and task status.
+- `docs/project-management/PROGRESS.md` — factual record of changes and checks.
+- `docs/maintenance/SITE_MAINTENANCE.md` — this guide.
 
 ## Editing content safely
 1. Keep Persian pages in RTL and English pages in LTR; preserve the correct `lang` attribute.
