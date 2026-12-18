@@ -430,7 +430,8 @@ document.querySelectorAll("#primary-navigation a").forEach(link=>link.addEventLi
   }
 }));
 document.addEventListener("keydown",event=>{
-  if(event.key==="Escape")closePrimaryNavigation(true);
+  const nav=document.getElementById("primary-navigation");
+  if(event.key==="Escape"&&nav&&nav.classList.contains("open"))closePrimaryNavigation(true);
 });
 document.addEventListener("click",event=>{
   const nav=document.getElementById("primary-navigation");

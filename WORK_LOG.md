@@ -97,3 +97,5 @@
 | 2026-12-18 | Social preview metadata parity | fa/about.html, en/about.html, scripts/validate_site.py | Added profile-image and Twitter-card metadata to About pages; validator now requires core Open Graph and Twitter metadata across all localized pages. | Source-level metadata checks; CI pending. | COMPLETED |
 
 | 2026-12-18 | Main landmark boundary refinement | fa/index.html, en/index.html | Positioned the global copyright footer outside the main content landmark, retaining a single main region for the page content. | Source-level landmark balance assertions; CI pending. | COMPLETED |
+
+| 2026-12-18 | Mobile-menu Escape-key focus correction | All six localized pages | Escape now closes and returns focus only when the mobile navigation is actually open; pressing Escape elsewhere no longer targets a hidden menu button. | Handler source assertions passed; browser keyboard interaction still unavailable. | COMPLETED |

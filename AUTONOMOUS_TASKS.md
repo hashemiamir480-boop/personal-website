@@ -84,3 +84,5 @@ Branch: main
 - [COMPLETED] Complete social-sharing metadata for both About pages and require Open Graph/Twitter metadata on all localized public pages.
 
 - [COMPLETED] Keep the global copyright footer outside the main content landmark while preserving the focusable skip-navigation target.
+
+- [COMPLETED] Prevent Escape from moving focus to a hidden mobile-menu button when the menu is already closed.
