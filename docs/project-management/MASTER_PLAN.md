@@ -47,7 +47,11 @@ A task is done only when the intended change exists, relevant automated checks p
 
 
 ## Current navigation and page rollout
-- The public navigation has five primary destinations in both Persian and English: About, Skills, Courses/Training, Portfolio, and Contact.
-- About and Portfolio are standalone localized HTML pages (`about.html` and `projects.html`). Skills, Courses/Training, and Contact are homepage sections reached by stable in-page anchors; do not create duplicate standalone pages unless the product owner explicitly changes this requirement.
-- Keep the five destinations visible and reachable from the primary navigation on both homepages and both standalone pages, with correct language-specific labels, paths, and RTL/LTR behavior.
-- Treat the first rollout as complete only after the Persian and English navigation destinations are consistent, all links resolve, and static validation plus CI pass.
+- The five primary destinations in both Persian and English are About, Skills, Courses/Training, Portfolio, and Contact.
+- Each destination MUST be a separate standalone HTML document in each language: ten localized destination pages in total.
+- Required paths in both `fa/` and `en/`: `about.html`, `skills.html`, `courses.html`, `projects.html`, and `contact.html`.
+- Preserve the existing `about.html` and `projects.html` pages; create the missing Skills, Courses, and Contact pages in both languages.
+- Existing homepage sections must remain intact. Adding standalone pages does not authorize deleting, replacing, or converting homepage content.
+- Both homepages and all ten destination pages must expose consistent localized navigation to the five standalone destinations.
+- Each language switch must open the equivalent destination in the other language (for example, `fa/skills.html` ↔ `en/skills.html`).
+- The rollout is complete only after all ten pages, navigation, reciprocal language switching, SEO metadata, sitemap coverage, static validation, and CI have been verified.
