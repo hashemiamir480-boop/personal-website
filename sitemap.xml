@@ -13,6 +13,8 @@
   </url>
   <url>
     <loc>https://hashemiamir480-boop.github.io/personal-website/fa/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://hashemiamir480-boop.github.io/personal-website/fa/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hashemiamir480-boop.github.io/personal-website/en/about.html"/>
   </url>
   <url>
     <loc>https://hashemiamir480-boop.github.io/personal-website/en/about.html</loc>
