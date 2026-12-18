@@ -70,3 +70,7 @@ Branch: main
 - [COMPLETED] Add a downloadable vCard contact file and bilingual save-contact action using the contact details already published on the site.
 - [COMPLETED] Extend static validation to guard the progressive-enhancement fallback and vCard integrity.
 - [BLOCKED] Real browser/no-JavaScript rendering, screen-reader testing, responsive screenshots, and Lighthouse remain unavailable without a browser runtime.
+
+- [COMPLETED] Add a single semantic main landmark to both homepages and make the skip-link target focusable.
+- [COMPLETED] Mark contact glyph wrappers as decorative and provide an accessible name for the Persian network illustration.
+- [COMPLETED] Extend the validator to require exactly one main landmark on every localized public page.

@@ -28,6 +28,7 @@ class PageParser(HTMLParser):
         self.html_lang: str | None = None
         self.html_dir: str | None = None
         self.h1_count = 0
+        self.main_count = 0
         self.has_title = False
         self.has_description = False
         self.in_title = False
@@ -39,6 +40,8 @@ class PageParser(HTMLParser):
             self.html_dir = attrs.get("dir")
         if tag == "h1":
             self.h1_count += 1
+        if tag == "main":
+            self.main_count += 1
         if tag == "title":
             self.in_title = True
         if tag == "meta" and attrs.get("name", "").lower() == "description" and attrs.get("content", "").strip():
@@ -144,6 +147,8 @@ def main() -> int:
                 errors.append(f"{relative_page}: expected dir={expected_dir}, found {parser.html_dir}")
             if parser.h1_count != 1:
                 errors.append(f"{relative_page}: expected exactly one h1, found {parser.h1_count}")
+            if parser.main_count != 1:
+                errors.append(f"{relative_page}: expected exactly one main landmark, found {parser.main_count}")
             source = page.read_text(encoding="utf-8")
             if 'class="no-js"' not in source or 'classList.replace("no-js","js")' not in source:
                 errors.append(f"{relative_page}: missing progressive-enhancement JavaScript state")
