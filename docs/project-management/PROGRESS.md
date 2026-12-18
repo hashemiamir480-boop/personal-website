@@ -101,3 +101,20 @@
 | 2026-12-18 | Mobile-menu Escape-key focus correction | All six localized pages | Escape now closes and returns focus only when the mobile navigation is actually open; pressing Escape elsewhere no longer targets a hidden menu button. | Handler source assertions passed; browser keyboard interaction still unavailable. | COMPLETED |
 
 | 2026-12-18 | Escape-key regression test | scripts/validate_site.py | Static validator now checks that localized pages gate Escape handling on the menu's open state. | CI pending. | COMPLETED |
+
+
+## 2026-12-19 — Navigation rollout objective recorded
+| Time | Activity | Files | Result | Tests / Notes | Status |
+|---|---|---|---|---|---|
+| Not available | Reconciled the requested five destinations against live localized pages | fa/index.html, en/index.html, fa/about.html, en/about.html, fa/projects.html, en/projects.html | Confirmed About and Portfolio are standalone pages; Skills, Courses/Training, and Contact are homepage sections. Persian course anchor is `#certs`; English uses `#training`, so anchor parity requires attention. | Read current `main`; no code changes made in this planning step. | COMPLETED |
+| Not available | Recorded the bilingual navigation rollout, scope, dependencies, and acceptance criteria | MASTER_PLAN.md, TASKS.md | Established a single scope: five navigation destinations in both languages, not five duplicate HTML pages. | Documentation-only planning update prepared on branch `docs/plan-bilingual-navigation-pages`. | IN PROGRESS |
+
+
+## 2026-12-19 — Scope correction from product owner
+| Time | Activity | Files | Result | Tests / Notes | Status |
+|---|---|---|---|---|---|
+| Not available | Corrected the page architecture requirement after explicit clarification | MASTER_PLAN.md, TASKS.md | The five destinations must each be separate standalone HTML pages in both languages (ten localized destination pages total). Homepage sections must remain intact and are not substitutes for standalone pages. | Planning clarification only; no website implementation has been performed. | COMPLETED |
+| Not available | Revised implementation scope and acceptance criteria | MASTER_PLAN.md, TASKS.md | Added creation of fa/en skills.html, courses.html, and contact.html; retain existing About and Projects pages; update navigation, sitemap, metadata, and validation. | Documentation PR #2 amended; implementation remains pending. | IN PROGRESS |
+
+
+| 2026-12-19 | Reconciled contradictory planning instructions before PR review | docs/project-management/MASTER_PLAN.md, docs/project-management/TASKS.md | Removed the obsolete anchor-only/avoid-duplicate-pages direction; the authoritative scope now consistently requires ten standalone localized destination pages while preserving homepage sections. | Documentation-only correction on PR #2 branch. Implementation and CI for the website rollout remain pending; no merge performed. | COMPLETED |

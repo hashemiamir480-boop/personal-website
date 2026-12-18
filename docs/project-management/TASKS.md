@@ -1,7 +1,7 @@
 # Autonomous Website Development Tasks
 
-Last reviewed: 2026-12-18
-Branch: main
+Last reviewed: 2026-12-19
+Branch: docs/plan-bilingual-navigation-pages
 
 ## Completed
 - [COMPLETED] Audit repository structure, root redirect, Persian and English homepages, both About pages, shared CSS, SEO files, and key assets.
@@ -48,7 +48,7 @@ Branch: main
 - [COMPLETED] Add both portfolio URLs to the sitemap with reciprocal fa/en hreflang.
 
 ## New priorities
-- [HIGH] Review whether further standalone pages add value beyond the existing homepage sections; do not duplicate content without verified depth.
+- [SUPERSEDED] Earlier suggestion to avoid additional standalone pages is obsolete. The approved scope requires five standalone destination pages per language (ten total); follow the current objective and acceptance criteria below.
 - [MEDIUM] Inspect image dimensions and compression to identify safe performance improvements.
 - [MEDIUM] Extend automated checks for reciprocal language alternates and public-page navigation reachability.
 - [BLOCKED] Browser screenshots, real-device responsive review, interactive keyboard testing, and Lighthouse audits remain unavailable in this execution environment.
@@ -88,3 +88,27 @@ Branch: main
 - [COMPLETED] Prevent Escape from moving focus to a hidden mobile-menu button when the menu is already closed.
 
 - [COMPLETED] Add CI coverage for Escape-key handling so focus is returned only when the navigation menu was open.
+
+
+## Current objective — create five standalone bilingual destination pages
+- [IN PROGRESS] Build five distinct standalone HTML pages in Persian and English: About, Skills, Courses/Training, Portfolio, and Contact.
+- [PENDING] Preserve existing `fa/about.html`, `en/about.html`, `fa/projects.html`, and `en/projects.html`; create `skills.html`, `courses.html`, and `contact.html` in both language directories.
+- [PENDING] Populate Skills and Courses pages using only verified information already present in the site/resume and approved project context. Do not invent skills, levels, certificates, course details, or dates.
+- [PENDING] Create dedicated Contact pages with the existing approved contact methods and working Telegram, WhatsApp, LinkedIn, email, and vCard actions where those details are already available.
+- [PENDING] Add consistent navigation and reciprocal language switching across all ten localized destination pages.
+- [PENDING] Update homepage navigation to link to the new standalone pages, without replacing, deleting, or converting existing homepage sections. The homepage content must otherwise remain intact.
+- [PENDING] Update sitemap.xml, canonical URLs, hreflang, Open Graph/Twitter metadata, and static validator coverage for all ten destination pages.
+- [PENDING] Verify paths, internal links, responsive/mobile navigation, no-JavaScript fallback, keyboard accessibility, and RTL/LTR direction.
+- [PENDING] Run `python scripts/validate_site.py`, review the complete diff, and confirm GitHub Actions validation passes.
+- [PENDING] Verify GitHub Pages deployment after merge before declaring the rollout live.
+
+### Scope decision
+The product owner explicitly requires five separate HTML pages per language (ten localized destination documents total). Skills, Courses, and Contact must not remain homepage-section-only destinations. Existing homepage sections may remain as they are; do not remove or rewrite them as part of this mission.
+
+### Acceptance criteria
+1. Persian and English each have five distinct destination HTML files: About, Skills, Courses, Portfolio, and Contact.
+2. All ten pages contain consistent localized primary navigation and working reciprocal language switching.
+3. Both homepages link to the five standalone pages; existing homepage content and sections remain intact.
+4. Skills, Courses, and Contact pages contain accurate, verified, useful content with no invented claims.
+5. All pages have correct RTL/LTR, metadata, canonical/hreflang, social previews, sitemap entries, accessibility, and responsive behavior.
+6. Static validator and CI pass; deployment is checked after merge.

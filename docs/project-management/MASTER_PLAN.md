@@ -44,3 +44,14 @@ Maintain and steadily improve a bilingual Persian/English personal portfolio web
 
 ## Definition of done
 A task is done only when the intended change exists, relevant automated checks pass, the diff has been reviewed, and the task tracker and progress log accurately describe the result.
+
+
+## Current navigation and page rollout
+- The five primary destinations in both Persian and English are About, Skills, Courses/Training, Portfolio, and Contact.
+- Each destination MUST be a separate standalone HTML document in each language: ten localized destination pages in total.
+- Required paths in both `fa/` and `en/`: `about.html`, `skills.html`, `courses.html`, `projects.html`, and `contact.html`.
+- Preserve the existing `about.html` and `projects.html` pages; create the missing Skills, Courses, and Contact pages in both languages.
+- Existing homepage sections must remain intact. Adding standalone pages does not authorize deleting, replacing, or converting homepage content.
+- Both homepages and all ten destination pages must expose consistent localized navigation to the five standalone destinations.
+- Each language switch must open the equivalent destination in the other language (for example, `fa/skills.html` ↔ `en/skills.html`).
+- The rollout is complete only after all ten pages, navigation, reciprocal language switching, SEO metadata, sitemap coverage, static validation, and CI have been verified.
