@@ -57,3 +57,11 @@
 | 2026-12-18 19:34 UTC | Improved mobile menu keyboard focus order | fa/index.html, en/index.html, fa/about.html, en/about.html | Opening the mobile menu now focuses its first link; Escape returns focus to the toggle; same-page navigation transfers focus to its target | Static assertions passed for all four pages; browser interaction test remains unavailable | COMPLETED |
 
 | 2026-12-18 19:35 UTC | Verified final keyboard-accessibility release | .github/workflows/validate-site.yml, GitHub Pages | Final static validation and full Pages build/deploy succeeded after focus-order improvements | CI run 29 and Pages run 114, head 3ee7e3f6; all jobs succeeded | COMPLETED |
+
+
+## 2026-12-18 — Portfolio expansion
+| Time | Activity | Files | Result | Tests / Notes | Status |
+|---|---|---|---|---|---|
+| 23:19 +03:30 | Re-audited repository tree, current page inventory, navigation, shared styles, sitemap, task tracker, and work log | Repository tree; four content pages; CSS; sitemap; project docs | Confirmed Home and About were standalone pages; skills, training, projects, and contact were homepage sections | Read live main branch; browser runtime unavailable | COMPLETED |
+| 23:19 +03:30 | Created standalone bilingual Projects & Practical Experience pages | fa/projects.html, en/projects.html | Added Delta small-office network and K20 internship using only confirmed facts; no invented technology stack, dates, duties, or outcomes | Static checks and CI to follow | COMPLETED |
+| 23:19 +03:30 | Connected navigation and updated discovery documentation | Four existing pages, sitemap.xml, AUTONOMOUS_TASKS.md, WORK_LOG.md | Portfolio pages are reachable from existing navigation and declare reciprocal language alternates | Static regression and Pages deployment pending | COMPLETED |

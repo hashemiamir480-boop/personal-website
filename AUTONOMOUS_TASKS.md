@@ -40,3 +40,15 @@ Branch: main
 - Preserve contact details and user-approved facts.
 - Do not delete existing assets or rewrite unrelated content.
 - Commit only inspected changes and record unavailable tests honestly.
+
+
+## Newly completed expansion
+- [COMPLETED] Add standalone Persian and English Projects & Practical Experience pages, using only the two verified experience entries.
+- [COMPLETED] Link both portfolio pages from the homepages and About pages; add reciprocal language switching.
+- [COMPLETED] Add both portfolio URLs to the sitemap with reciprocal fa/en hreflang.
+
+## New priorities
+- [HIGH] Review whether further standalone pages add value beyond the existing homepage sections; do not duplicate content without verified depth.
+- [MEDIUM] Inspect image dimensions and compression to identify safe performance improvements.
+- [MEDIUM] Extend automated checks for reciprocal language alternates and public-page navigation reachability.
+- [BLOCKED] Browser screenshots, real-device responsive review, interactive keyboard testing, and Lighthouse audits remain unavailable in this execution environment.
