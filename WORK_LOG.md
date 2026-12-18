@@ -35,3 +35,8 @@
 
 | 2026-12-18 19:28 UTC | Verified automated static validation in GitHub Actions | scripts/validate_site.py, .github/workflows/validate-site.yml | CI completed successfully and reported: Static site validation passed: 6 HTML pages checked | Run 1 / job 155399579624 succeeded; run 2 also reported success | COMPLETED |
 | 2026-12-18 19:28 UTC | Checked current GitHub Pages deployment | GitHub Actions | Latest Pages run for current main commit was in progress; several earlier rapid-push deployments were cancelled | Run 89, head SHA 92b464ff; final deployment not yet confirmed | IN PROGRESS |
+
+| 2026-12-18 19:29 UTC | Strengthened automated QA checks | scripts/validate_site.py | Added checks for html lang, title, meta descriptions, image alt text, and sitemap targets | First strengthened run exposed missing description on root redirect; root metadata was corrected and subsequent run 8 passed | COMPLETED |
+| 2026-12-18 19:29 UTC | Improved above-the-fold image loading hints and browser chrome metadata | fa/index.html, en/index.html | Added async image decoding, high fetch priority for profile image, and theme-color metadata | Source-level verification; browser performance measurement still unavailable | COMPLETED |
+| 2026-12-18 19:29 UTC | Security link audit | fa/index.html, en/index.html, fa/about.html, en/about.html | All target=_blank links use noopener/noreferrer; no insecure HTTP links found | Static link scan | COMPLETED |
+| 2026-12-18 19:29 UTC | Verified strengthened CI workflow | .github/workflows/validate-site.yml, scripts/validate_site.py | Latest checked run succeeded after root redirect description fix | GitHub Actions run 8, head e4b5af22; success | COMPLETED |
