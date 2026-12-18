@@ -24,15 +24,15 @@ Branch: main
 
 ## In progress
 - [COMPLETED] Verify expanded static validation workflow: GitHub Actions runs 19 and 20 passed on the current site changes.
-- [IN PROGRESS] Verify GitHub Pages deployment after the latest navigation and sitemap updates.
+- [COMPLETED] Verify GitHub Pages build and deploy jobs succeeded for commit 804b9328 (run 107).
 - [BLOCKED] Perform actual browser rendering, responsive viewport screenshots, keyboard interaction tests, and Lighthouse audits; no browser automation or visual inspection runtime is available in this execution session.
 
 ## Next priorities
-- [PENDING] Run and refine scripts/validate_site.py based on the first GitHub Actions result.
+- [COMPLETED] Refine scripts/validate_site.py based on GitHub Actions feedback; the strengthened validator now passes.
 - [PENDING] Inspect image dimensions and compression; preserve the original portrait unless a safe optimization is proven.
 - [PENDING] Perform visual review at narrow mobile, tablet, laptop, and wide desktop breakpoints when a browser runtime is available.
 - [PENDING] Evaluate additional performance improvements only after measuring the current site.
-- [PENDING] Reassess SEO metadata and sitemap after deployment is confirmed.
+- [COMPLETED] Reassess reciprocal hreflang and sitemap coverage; all four public content pages are listed with language alternates.
 
 ## Guardrails
 - Preserve the existing dark/gold visual identity.
