@@ -13,6 +13,7 @@ Branch: main
 ## In progress
 - [IN PROGRESS] Perform deeper browser-level responsive and visual QA; browser automation is not available in the current connector session.
 - [PENDING] Review structured data opportunities without inventing credentials or employment history.
+- [COMPLETED] Add skip-to-main-content links to all three primary content pages.
 
 ## Completed
 - [COMPLETED] Replace unsupported Persian "work experience" duration-style statistic with a factual "practical experience and internship" label.
