@@ -5,9 +5,9 @@ Last reviewed: 2026-12-19
 ## Current implementation status — PR #3
 - Branch: `feat/ten-bilingual-standalone-pages`
 - Latest implementation checkpoint: `24cfdee3301f16e52a6fcf2400ddf022c0b99039` (latest implementation/QA checkpoint; later commits in this branch are documentation-only).
-- Previous documentation checkpoint (historical): `6b7683754dd1eb6a4a4107d11df853033a56229b`.
-- Latest documentation checkpoint: `a67115dd7f0308066dfd34e3f43417d3c6489ee2` (documentation-only commit; updated only `TASKS.md` and `PROGRESS.md` in its follow-up).
-- Latest documentation CI: GitHub Actions run [50481223691](https://github.com/hashemiamir480-boop/personal-website/actions/runs/50481223691) — **SUCCESS**, run #69 (`Static site checks`), associated with documentation-only commit `a67115dd7f0308066dfd34e3f43417d3c6489ee2`.
+- Previous documentation checkpoint (historical): `a67115dd7f0308066dfd34e3f43417d3c6489ee2` (the earlier `6b7683754dd1eb6a4a4107d11df853033a56229b` remains part of the historical commit log).
+- Latest verified documentation checkpoint before this reconciliation: `bb7c04f6e3238f66442ec0d186a8812e7c95435a` (documentation-only; the current reconciliation edits follow it in Git history).
+- Latest CI for that checkpoint: GitHub Actions run [50481510509](https://github.com/hashemiamir480-boop/personal-website/actions/runs/50481510509) — **SUCCESS**, run #71 (`Static site checks`), associated with commit `bb7c04f6e3238f66442ec0d186a8812e7c95435a`.
 - Ten standalone destination pages are complete: five in `fa/` and five in `en/` (About, Skills, Courses, Projects, Contact).
 - Homepage sections are preserved; shared styles, navigation, validation, canonical/hreflang/social metadata, and sitemap coverage are implemented.
 - Static CI: GitHub Actions run [50393081552](https://github.com/hashemiamir480-boop/personal-website/actions/runs/50393081552) — **SUCCESS**, for commit `24cfdee3301f16e52a6fcf2400ddf022c0b99039`; the workflow ran `python scripts/validate_site.py` and reported 14 HTML pages checked.
