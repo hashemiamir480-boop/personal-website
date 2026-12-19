@@ -18,6 +18,10 @@ Maintain and steadily improve a bilingual Persian/English personal portfolio web
 - CI: `.github/workflows/validate-site.yml`.
 - Public language pages live under `fa/` and `en/`.
 
+## Team governance
+
+The official team roles, authority boundaries, independent QA process, and Pull Request merge controls are defined in [TEAM_ROLES.md](TEAM_ROLES.md). Follow that document for responsibility assignments and review workflow.
+
 ## Working protocol
 1. Read this plan, `docs/project-management/TASKS.md`, and `docs/project-management/PROGRESS.md` before making changes.
 2. Inspect the current repository state; never assume a previous checkpoint is still current.
