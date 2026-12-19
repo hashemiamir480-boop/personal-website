@@ -4,7 +4,7 @@ Last reviewed: 2026-12-19
 
 ## Current implementation status — PR #3
 - Branch: `feat/ten-bilingual-standalone-pages`
-- Latest implementation checkpoint: `24cfdee3301f16e52a6fcf2400ddf022c0b99039`
+- Latest implementation checkpoint: `24cfdee3301f16e52a6fcf2400ddf022c0b99039` (implementation/QA commit); subsequent documentation-only branch HEAD: `7f6e4dd64ba6ea8d4c087f40a158fba4a2cebb72`
 - Ten standalone destination pages are complete: five in `fa/` and five in `en/` (About, Skills, Courses, Projects, Contact).
 - Homepage sections are preserved; shared styles, navigation, validation, canonical/hreflang/social metadata, and sitemap coverage are implemented.
 - Static CI: GitHub Actions run [50393081552](https://github.com/hashemiamir480-boop/personal-website/actions/runs/50393081552) — **SUCCESS**, for commit `24cfdee3301f16e52a6fcf2400ddf022c0b99039`; the workflow ran `python scripts/validate_site.py` and reported 14 HTML pages checked.
@@ -45,7 +45,6 @@ Last reviewed: 2026-12-19
 - [COMPLETED] Refine scripts/validate_site.py based on GitHub Actions feedback; the strengthened validator passes.
 - [COMPLETED] Inspect the profile image dimensions; the source image is 640×640 and retained without unmeasured compression changes.
 - [NOT TESTED] Visual review at narrow mobile, tablet, laptop, and wide desktop breakpoints remains outstanding until a browser runtime is available.
-- [PENDING] Evaluate additional performance improvements only after measuring the current site.
 - [COMPLETED] Reassess reciprocal hreflang and sitemap coverage; the current rollout covers both homepages and all ten standalone destination pages.
 
 ## Guardrails
@@ -104,20 +103,11 @@ Last reviewed: 2026-12-19
 - [COMPLETED] Add CI coverage for Escape-key handling so focus is returned only when the navigation menu was open.
 
 
-## Historical planning checkpoint — five standalone bilingual destination pages (superseded by the completed rollout)
-- [IN PROGRESS] Build five distinct standalone HTML pages in Persian and English: About, Skills, Courses/Training, Portfolio, and Contact.
-- [PENDING] Preserve existing `fa/about.html`, `en/about.html`, `fa/projects.html`, and `en/projects.html`; create `skills.html`, `courses.html`, and `contact.html` in both language directories.
-- [PENDING] Populate Skills and Courses pages using only verified information already present in the site/resume and approved project context. Do not invent skills, levels, certificates, course details, or dates.
-- [PENDING] Create dedicated Contact pages with the existing approved contact methods and working Telegram, WhatsApp, LinkedIn, email, and vCard actions where those details are already available.
-- [PENDING] Add consistent navigation and reciprocal language switching across all ten localized destination pages.
-- [PENDING] Update homepage navigation to link to the new standalone pages, without replacing, deleting, or converting existing homepage sections. The homepage content must otherwise remain intact.
-- [PENDING] Update sitemap.xml, canonical URLs, hreflang, Open Graph/Twitter metadata, and static validator coverage for all ten destination pages.
-- [PENDING] Verify paths, internal links, responsive/mobile navigation, no-JavaScript fallback, keyboard accessibility, and RTL/LTR direction.
-- [PENDING] Run `python scripts/validate_site.py`, review the complete diff, and confirm GitHub Actions validation passes.
-- [PENDING] Verify GitHub Pages deployment after merge before declaring the rollout live.
+## Archived planning decision — 2026-12-19
+The original planning checklist below was superseded by implementation. Its former pending items are intentionally not presented as current task statuses: the ten standalone pages, navigation, language switching, SEO metadata, sitemap coverage, and static validation were completed and are recorded in the current status above and the rollout checkpoint below. The acceptance criteria remain as historical scope documentation.
 
 ### Scope decision
-The product owner explicitly requires five separate HTML pages per language (ten localized destination documents total). Skills, Courses, and Contact must not remain homepage-section-only destinations. Existing homepage sections may remain as they are; do not remove or rewrite them as part of this mission.
+The product owner explicitly requires five separate HTML pages per language (ten localized destination documents total). Skills, Courses, and Contact must not remain homepage-section-only destinations. Existing homepage sections remain intact.
 
 ### Acceptance criteria
 1. Persian and English each have five distinct destination HTML files: About, Skills, Courses, Portfolio, and Contact.
@@ -126,11 +116,6 @@ The product owner explicitly requires five separate HTML pages per language (ten
 4. Skills, Courses, and Contact pages contain accurate, verified, useful content with no invented claims.
 5. All pages have correct RTL/LTR, metadata, canonical/hreflang, social previews, sitemap entries, accessibility, and responsive behavior.
 6. Static validator and CI pass; deployment is checked after merge.
-
-- [IN PROGRESS] Build the approved ten standalone bilingual destination pages and shared five-destination navigation.
-- [COMPLETED] Created Persian and English Skills, Courses, and Contact standalone pages; updated existing About and Projects navigation and both homepage navigation bars.
-- [COMPLETED] Added equivalent-page language switching, per-page canonical/hreflang/social metadata, and sitemap entries for all twelve localized URLs (homepages plus ten destinations).
-- [IN PROGRESS] Extend and run static validation; verify CI and review the complete pull-request diff.
 
 ## Ten-page rollout — implementation status at the previous checkpoint
 - [COMPLETED] All five standalone destinations exist in both languages: About, Skills, Courses, Projects, and Contact.
