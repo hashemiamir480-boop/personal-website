@@ -4,7 +4,7 @@ Last reviewed: 2026-12-19
 
 ## Current implementation status — PR #3
 - Branch: `feat/ten-bilingual-standalone-pages`
-- Latest implementation checkpoint: `24cfdee3301f16e52a6fcf2400ddf022c0b99039` (implementation/QA commit); subsequent documentation-only branch HEAD: `7f6e4dd64ba6ea8d4c087f40a158fba4a2cebb72`
+- Latest implementation checkpoint: `24cfdee3301f16e52a6fcf2400ddf022c0b99039` (implementation/QA commit); latest documentation-only branch HEAD: `f22c0fe58dddc024e168308c308fda4df90c6c6b`
 - Ten standalone destination pages are complete: five in `fa/` and five in `en/` (About, Skills, Courses, Projects, Contact).
 - Homepage sections are preserved; shared styles, navigation, validation, canonical/hreflang/social metadata, and sitemap coverage are implemented.
 - Static CI: GitHub Actions run [50393081552](https://github.com/hashemiamir480-boop/personal-website/actions/runs/50393081552) — **SUCCESS**, for commit `24cfdee3301f16e52a6fcf2400ddf022c0b99039`; the workflow ran `python scripts/validate_site.py` and reported 14 HTML pages checked.
