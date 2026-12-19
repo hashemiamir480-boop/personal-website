@@ -2,23 +2,28 @@
 
 Last reviewed: 2026-12-19
 
-## Current implementation status — PR #3
-- Branch: `feat/ten-bilingual-standalone-pages`
-- Latest implementation checkpoint: `24cfdee3301f16e52a6fcf2400ddf022c0b99039` (latest implementation/QA checkpoint; later commits in this branch are documentation-only).
-- Previous documentation checkpoint (historical): `a67115dd7f0308066dfd34e3f43417d3c6489ee2` (the earlier `6b7683754dd1eb6a4a4107d11df853033a56229b` remains part of the historical commit log).
-- Latest verified documentation checkpoint before this reconciliation: `bb7c04f6e3238f66442ec0d186a8812e7c95435a` (documentation-only; the current reconciliation edits follow it in Git history).
-- Latest CI for that checkpoint: GitHub Actions run [50481510509](https://github.com/hashemiamir480-boop/personal-website/actions/runs/50481510509) — **SUCCESS**, run #71 (`Static site checks`), associated with commit `bb7c04f6e3238f66442ec0d186a8812e7c95435a`.
-- Ten standalone destination pages are complete: five in `fa/` and five in `en/` (About, Skills, Courses, Projects, Contact).
-- Homepage sections are preserved; shared styles, navigation, validation, canonical/hreflang/social metadata, and sitemap coverage are implemented.
-- Static CI: GitHub Actions run [50393081552](https://github.com/hashemiamir480-boop/personal-website/actions/runs/50393081552) — **SUCCESS**, for commit `24cfdee3301f16e52a6fcf2400ddf022c0b99039`; the workflow ran `python scripts/validate_site.py` and reported 14 HTML pages checked.
-- Browser rendering/screenshots, real-device keyboard and screen-reader testing, and Lighthouse: **NOT TESTED** in this environment.
-- PR #3: [open](https://github.com/hashemiamir480-boop/personal-website/pull/3), **OPEN / UNMERGED**. No production deployment is claimed for this unmerged branch.
+## Current repository and implementation status — reconciled 2026-12-19
 
-## Current remaining work
-- [PENDING] Perform visual, responsive, keyboard, and assistive-technology review when a suitable browser/device test environment is available.
-- [PENDING] Reassess measured performance opportunities only after obtaining browser/Lighthouse measurements.
-- Do not change course statuses or personal/resume information as part of this remaining work.
+- **Current main checkpoint:** `3896f4101274358a2bb4268b78c1a8b08cc1d150` (verified as the merge commit for PR #5 and the checked-out `main` HEAD in post-merge CI run #80).
+- **PR #3 — Ten standalone bilingual destination pages:** [merged](https://github.com/hashemiamir480-boop/personal-website/pull/3); merge commit `c82b4f7449013348e23e2551476fcf4ec7e6ea7d`.
+- **PR #4 — Formal team roles and QA workflow:** [merged](https://github.com/hashemiamir480-boop/personal-website/pull/4); merge commit `24d950d36e1f47297089011e70e733d8994a3697`.
+- **PR #5 — Bilingual Skills, Courses and Contact redesign:** [merged](https://github.com/hashemiamir480-boop/personal-website/pull/5); merge commit `3896f4101274358a2bb4268b78c1a8b08cc1d150`.
+- All three PRs are **CLOSED / MERGED**. No implementation PR among #3–#5 is currently awaiting merge.
+- **Post-merge CI:** [run #80](https://github.com/hashemiamir480-boop/personal-website/actions/runs/50486655866) (`Static site checks`, event `push`, run ID `50486655866`) — **SUCCESS** on the current main checkpoint above. The job executed `python scripts/validate_site.py` and reported: `Static site validation passed: 14 HTML pages checked.`
+- **Owner visual confirmation:** the owner confirmed that both live homepage URLs opened and that their visual output was satisfactory. This is owner-observed homepage confirmation, not a complete independent browser, responsive, accessibility, or Lighthouse audit.
+- **Independent browser verification — Jonas Mission #006:** **BLOCKED / INCONCLUSIVE**. The test environment could not resolve or access the production domain; therefore the live browser result was not established.
+- The ten standalone localized destination pages (About, Skills, Courses, Projects, Contact in Persian and English), bilingual navigation, and the Skills/Courses/Contact redesign are implemented and merged. The approved visual design and homepage content remain in place.
+- Historical implementation and documentation checkpoints below are retained as records of what was known at the time. Any old OPEN / UNMERGED or pending-merge statement is historical and is superseded by this reconciliation; it is not the current repository state.
 
+## Current outstanding work — evidence gaps and owner decisions
+
+- [PENDING — QA] Complete live browser verification when a test environment can resolve and access the production domain.
+- [PENDING — QA] Capture and review responsive layouts at mobile, tablet, and desktop breakpoints.
+- [PENDING — QA] Complete keyboard and accessibility review, including assistive-technology/screen-reader checks.
+- [PENDING — QA] Run Lighthouse and record measured performance, accessibility, best-practices, and SEO results. Do not infer scores before a real run.
+- [BLOCKED — CONTENT-001] Resolve the education wording discrepancy only after the owner confirms the correct wording. Do not guess or edit personal education details before confirmation.
+- [INFORMATIONAL / LOW PRIORITY — SEO-001] Metadata observation only; no urgent implementation action is authorized by this finding. Reassess during the next SEO review.
+- Preserve all approved factual guardrails and existing course counts/statuses while carrying out QA or future content work.
 
 ## Completed
 - [COMPLETED] Audit repository structure, root redirect, Persian and English homepages, both About pages, shared CSS, SEO files, and key assets.
@@ -41,7 +46,7 @@ Last reviewed: 2026-12-19
 
 ## Completed historical validation checkpoints
 - [COMPLETED] Expanded static validation workflow: GitHub Actions runs 19 and 20 passed on the then-current site changes.
-- [COMPLETED] GitHub Pages build and deploy jobs succeeded for main-branch commit 804b9328 (run 107); this historical deployment does not represent the unmerged PR #3 branch.
+- [HISTORICAL] GitHub Pages build and deploy jobs succeeded for main-branch commit 804b9328 (run 107); this earlier deployment record predates PR #3's later merge.
 - [NOT TESTED] Browser rendering, responsive viewport screenshots, keyboard interaction tests, screen-reader testing, and Lighthouse audits have not been performed for the current PR branch.
 
 ## Historical priorities and current follow-up
@@ -126,11 +131,11 @@ The product owner explicitly requires five separate HTML pages per language (ten
 - [COMPLETED] Canonical URLs, reciprocal hreflang, Open Graph/Twitter metadata, and sitemap coverage are validated.
 - [COMPLETED] Static validator passed in GitHub Actions run 50392926525 for PR #3 (commit 0d1e13978b96b31d187a723c8405fed10aeffdd5).
 - [BLOCKED] Browser screenshots, real-device keyboard/screen-reader testing, and Lighthouse require a browser runtime; none is claimed.
-- [PENDING REVIEW] PR #3 remains open and unmerged by design.
+- [HISTORICAL — superseded by the 2026-12-19 merge reconciliation] At the time of this earlier checkpoint, PR #3 was open and unmerged.
 
 
 ## Latest documentation reconciliation checkpoint — 2026-12-19
 - [COMPLETED] Reconciled the current branch and latest implementation SHA with PR #3.
 - [COMPLETED] Recorded the successful static CI run 50393081552 against commit 24cfdee3301f16e52a6fcf2400ddf022c0b99039.
 - [NOT TESTED] Browser, real-device, screen-reader, and Lighthouse validation remain unperformed.
-- [IN REVIEW] PR #3 remains open and unmerged; deployment of this branch is not claimed.
+- [HISTORICAL — superseded by the 2026-12-19 merge reconciliation] PR #3 was open and unmerged at this earlier checkpoint; it was subsequently merged with commit `c82b4f7449013348e23e2551476fcf4ec7e6ea7d`.
