@@ -1,7 +1,21 @@
 # Autonomous Website Development Tasks
 
 Last reviewed: 2026-12-19
-Branch: docs/plan-bilingual-navigation-pages
+
+## Current implementation status — PR #3
+- Branch: `feat/ten-bilingual-standalone-pages`
+- Latest implementation checkpoint: `24cfdee3301f16e52a6fcf2400ddf022c0b99039`
+- Ten standalone destination pages are complete: five in `fa/` and five in `en/` (About, Skills, Courses, Projects, Contact).
+- Homepage sections are preserved; shared styles, navigation, validation, canonical/hreflang/social metadata, and sitemap coverage are implemented.
+- Static CI: GitHub Actions run [50393081552](https://github.com/hashemiamir480-boop/personal-website/actions/runs/50393081552) — **SUCCESS**, for commit `24cfdee3301f16e52a6fcf2400ddf022c0b99039`; the workflow ran `python scripts/validate_site.py` and reported 14 HTML pages checked.
+- Browser rendering/screenshots, real-device keyboard and screen-reader testing, and Lighthouse: **NOT TESTED** in this environment.
+- PR #3: [open](https://github.com/hashemiamir480-boop/personal-website/pull/3), **OPEN / UNMERGED**. No production deployment is claimed for this unmerged branch.
+
+## Current remaining work
+- [PENDING] Perform visual, responsive, keyboard, and assistive-technology review when a suitable browser/device test environment is available.
+- [PENDING] Reassess measured performance opportunities only after obtaining browser/Lighthouse measurements.
+- Do not change course statuses or personal/resume information as part of this remaining work.
+
 
 ## Completed
 - [COMPLETED] Audit repository structure, root redirect, Persian and English homepages, both About pages, shared CSS, SEO files, and key assets.
@@ -22,17 +36,17 @@ Branch: docs/plan-bilingual-navigation-pages
 - [COMPLETED] Verify referenced resume PDFs and profile image exist through GitHub repository directory listings.
 - [COMPLETED] Run static source QA: HTML tag nesting, unique IDs, in-page anchors, local file references, JSON-LD syntax, sitemap coverage, CSS brace balance, accessibility hooks, and factual-content assertions.
 
-## In progress
-- [COMPLETED] Verify expanded static validation workflow: GitHub Actions runs 19 and 20 passed on the current site changes.
-- [COMPLETED] Verify GitHub Pages build and deploy jobs succeeded for commit 804b9328 (run 107).
-- [BLOCKED] Perform actual browser rendering, responsive viewport screenshots, keyboard interaction tests, and Lighthouse audits; no browser automation or visual inspection runtime is available in this execution session.
+## Completed historical validation checkpoints
+- [COMPLETED] Expanded static validation workflow: GitHub Actions runs 19 and 20 passed on the then-current site changes.
+- [COMPLETED] GitHub Pages build and deploy jobs succeeded for main-branch commit 804b9328 (run 107); this historical deployment does not represent the unmerged PR #3 branch.
+- [NOT TESTED] Browser rendering, responsive viewport screenshots, keyboard interaction tests, screen-reader testing, and Lighthouse audits have not been performed for the current PR branch.
 
-## Next priorities
-- [COMPLETED] Refine scripts/validate_site.py based on GitHub Actions feedback; the strengthened validator now passes.
-- [PENDING] Inspect image dimensions and compression; preserve the original portrait unless a safe optimization is proven.
-- [PENDING] Perform visual review at narrow mobile, tablet, laptop, and wide desktop breakpoints when a browser runtime is available.
+## Historical priorities and current follow-up
+- [COMPLETED] Refine scripts/validate_site.py based on GitHub Actions feedback; the strengthened validator passes.
+- [COMPLETED] Inspect the profile image dimensions; the source image is 640×640 and retained without unmeasured compression changes.
+- [NOT TESTED] Visual review at narrow mobile, tablet, laptop, and wide desktop breakpoints remains outstanding until a browser runtime is available.
 - [PENDING] Evaluate additional performance improvements only after measuring the current site.
-- [COMPLETED] Reassess reciprocal hreflang and sitemap coverage; all four public content pages are listed with language alternates.
+- [COMPLETED] Reassess reciprocal hreflang and sitemap coverage; the current rollout covers both homepages and all ten standalone destination pages.
 
 ## Guardrails
 - Preserve the existing dark/gold visual identity.
@@ -90,7 +104,7 @@ Branch: docs/plan-bilingual-navigation-pages
 - [COMPLETED] Add CI coverage for Escape-key handling so focus is returned only when the navigation menu was open.
 
 
-## Current objective — create five standalone bilingual destination pages
+## Historical planning checkpoint — five standalone bilingual destination pages (superseded by the completed rollout)
 - [IN PROGRESS] Build five distinct standalone HTML pages in Persian and English: About, Skills, Courses/Training, Portfolio, and Contact.
 - [PENDING] Preserve existing `fa/about.html`, `en/about.html`, `fa/projects.html`, and `en/projects.html`; create `skills.html`, `courses.html`, and `contact.html` in both language directories.
 - [PENDING] Populate Skills and Courses pages using only verified information already present in the site/resume and approved project context. Do not invent skills, levels, certificates, course details, or dates.
@@ -118,10 +132,17 @@ The product owner explicitly requires five separate HTML pages per language (ten
 - [COMPLETED] Added equivalent-page language switching, per-page canonical/hreflang/social metadata, and sitemap entries for all twelve localized URLs (homepages plus ten destinations).
 - [IN PROGRESS] Extend and run static validation; verify CI and review the complete pull-request diff.
 
-## Ten-page rollout — final status
+## Ten-page rollout — implementation status at the previous checkpoint
 - [COMPLETED] All five standalone destinations exist in both languages: About, Skills, Courses, Projects, and Contact.
 - [COMPLETED] All ten destination pages and both homepages expose the five destination links and equivalent-page language switching.
 - [COMPLETED] Canonical URLs, reciprocal hreflang, Open Graph/Twitter metadata, and sitemap coverage are validated.
 - [COMPLETED] Static validator passed in GitHub Actions run 50392926525 for PR #3 (commit 0d1e13978b96b31d187a723c8405fed10aeffdd5).
 - [BLOCKED] Browser screenshots, real-device keyboard/screen-reader testing, and Lighthouse require a browser runtime; none is claimed.
 - [PENDING REVIEW] PR #3 remains open and unmerged by design.
+
+
+## Latest documentation reconciliation checkpoint — 2026-12-19
+- [COMPLETED] Reconciled the current branch and latest implementation SHA with PR #3.
+- [COMPLETED] Recorded the successful static CI run 50393081552 against commit 24cfdee3301f16e52a6fcf2400ddf022c0b99039.
+- [NOT TESTED] Browser, real-device, screen-reader, and Lighthouse validation remain unperformed.
+- [IN REVIEW] PR #3 remains open and unmerged; deployment of this branch is not claimed.
