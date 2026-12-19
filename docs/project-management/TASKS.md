@@ -46,7 +46,7 @@ Last reviewed: 2026-12-19
 
 ## Completed historical validation checkpoints
 - [COMPLETED] Expanded static validation workflow: GitHub Actions runs 19 and 20 passed on the then-current site changes.
-- [COMPLETED] GitHub Pages build and deploy jobs succeeded for main-branch commit 804b9328 (run 107); this historical deployment does not represent the unmerged PR #3 branch.
+- [HISTORICAL] GitHub Pages build and deploy jobs succeeded for main-branch commit 804b9328 (run 107); this earlier deployment record predates PR #3's later merge.
 - [NOT TESTED] Browser rendering, responsive viewport screenshots, keyboard interaction tests, screen-reader testing, and Lighthouse audits have not been performed for the current PR branch.
 
 ## Historical priorities and current follow-up
@@ -138,4 +138,4 @@ The product owner explicitly requires five separate HTML pages per language (ten
 - [COMPLETED] Reconciled the current branch and latest implementation SHA with PR #3.
 - [COMPLETED] Recorded the successful static CI run 50393081552 against commit 24cfdee3301f16e52a6fcf2400ddf022c0b99039.
 - [NOT TESTED] Browser, real-device, screen-reader, and Lighthouse validation remain unperformed.
-- [IN REVIEW] PR #3 remains open and unmerged; deployment of this branch is not claimed.
+- [HISTORICAL — superseded by the 2026-12-19 merge reconciliation] PR #3 was open and unmerged at this earlier checkpoint; it was subsequently merged with commit `c82b4f7449013348e23e2551476fcf4ec7e6ea7d`.
