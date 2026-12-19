@@ -24,6 +24,7 @@ class PageParser(HTMLParser):
         self.ids: set[str] = set()
         self.references: list[str] = []
         self.alternates: dict[str, str] = {}
+        self.canonical: str | None = None
         self.jsonld_buffer: list[str] | None = None
         self.html_lang: str | None = None
         self.html_dir: str | None = None
@@ -53,6 +54,8 @@ class PageParser(HTMLParser):
             self.in_title = True
         if tag == "meta" and attrs.get("name", "").lower() == "description" and attrs.get("content", "").strip():
             self.has_description = True
+        if tag == "link" and attrs.get("rel", "").lower() == "canonical":
+            self.canonical = attrs.get("href")
         if tag == "link" and "alternate" in attrs.get("rel", "").lower().split() and attrs.get("hreflang") and attrs.get("href"):
             self.alternates[attrs["hreflang"].lower()] = attrs["href"]
         if tag == "img" and not attrs.get("alt", "").strip():
@@ -158,6 +161,9 @@ def main() -> int:
                 errors.append(f"{relative_page}: expected exactly one main landmark, found {parser.main_count}")
             if parser.main_focusable_count != 1:
                 errors.append(f"{relative_page}: main landmark must be focusable for skip navigation")
+            expected_canonical = "https://hashemiamir480-boop.github.io/personal-website/" + relative_page.replace("index.html", "")
+            if parser.canonical != expected_canonical:
+                errors.append(f"{relative_page}: canonical URL mismatch; expected {expected_canonical}, found {parser.canonical}")
             source = page.read_text(encoding="utf-8")
             if 'class="no-js"' not in source or 'classList.replace("no-js","js")' not in source:
                 errors.append(f"{relative_page}: missing progressive-enhancement JavaScript state")
@@ -188,8 +194,8 @@ def main() -> int:
     origin = "https://hashemiamir480-boop.github.io/personal-website/"
     pairs = [
         ("fa/index.html", "en/index.html", "fa/", "en/"),
-        ("fa/about.html", "en/about.html", "fa/about.html", "en/about.html"),
-        ("fa/projects.html", "en/projects.html", "fa/projects.html", "en/projects.html"),
+        *[(f"fa/{file}", f"en/{file}", f"fa/{file}", f"en/{file}")
+          for file in ("about.html", "skills.html", "courses.html", "projects.html", "contact.html")],
     ]
     for fa_page, en_page, fa_route, en_route in pairs:
         for relative, expected_fa, expected_en in (
@@ -207,8 +213,8 @@ def main() -> int:
 
     # Ensure each localized content page can be discovered from its language homepage.
     for homepage, expected in (
-        ("fa/", ("fa/index.html", "fa/about.html", "fa/projects.html")),
-        ("en/", ("en/index.html", "en/about.html", "en/projects.html")),
+        ("fa/", tuple(f"fa/{file}" for file in ("index.html", "about.html", "skills.html", "courses.html", "projects.html", "contact.html"))),
+        ("en/", tuple(f"en/{file}" for file in ("index.html", "about.html", "skills.html", "courses.html", "projects.html", "contact.html"))),
     ):
         start = (ROOT / homepage / "index.html").resolve()
         reachable = {start}
@@ -247,6 +253,9 @@ def main() -> int:
                 if not target.is_file():
                     errors.append(f"sitemap.xml: listed page does not exist: {location}")
 
+            expected_sitemap = {origin + lang + "/" + ("" if file == "index.html" else file) for lang in ("fa", "en") for file in ("index.html", "about.html", "skills.html", "courses.html", "projects.html", "contact.html")}
+            for missing in sorted(expected_sitemap - sitemap_urls):
+                errors.append(f"sitemap.xml: required localized URL is missing: {missing}")
             for url_node in sitemap_root.findall(".//{*}url"):
                 loc_node = url_node.find("{*}loc")
                 if loc_node is None or not (loc_node.text or "").strip():
@@ -286,6 +295,16 @@ def main() -> int:
             if required not in card:
                 errors.append(f"contact.vcf: missing {required}")
 
+    required_pages = [f"{lang}/{file}" for lang in ("fa", "en") for file in ("index.html", "about.html", "skills.html", "courses.html", "projects.html", "contact.html")]
+    for relative in required_pages:
+        target = ROOT / relative
+        if not target.is_file():
+            errors.append(f"required localized page is missing: {relative}")
+            continue
+        source = target.read_text(encoding="utf-8")
+        for destination in ("about.html", "skills.html", "courses.html", "projects.html", "contact.html"):
+            if "href=" + chr(34) + destination + chr(34) not in source:
+                errors.append(f"{relative}: navigation is missing {destination}")
     if errors:
         print("Static site validation failed:")
         for error in errors:

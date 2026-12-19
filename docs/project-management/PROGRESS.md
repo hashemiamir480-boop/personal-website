@@ -118,3 +118,67 @@
 
 
 | 2026-12-19 | Reconciled contradictory planning instructions before PR review | docs/project-management/MASTER_PLAN.md, docs/project-management/TASKS.md | Removed the obsolete anchor-only/avoid-duplicate-pages direction; the authoritative scope now consistently requires ten standalone localized destination pages while preserving homepage sections. | Documentation-only correction on PR #2 branch. Implementation and CI for the website rollout remain pending; no merge performed. | COMPLETED |
+
+
+## 2026-12-19 — Ten standalone bilingual destinations
+
+- Baseline inspected at main HEAD 5a9e469fd1ef0fc578e7a62f7e9944b7276f7e32: repository tree, master plan/task/progress docs, six existing localized pages, shared stylesheet, validator, sitemap, robots, root redirect, assets, and Actions workflow.
+- Existing homepage sections were preserved; only primary navigation was updated.
+- Added fa/en Skills, Courses, and Contact documents. Existing About and Projects pages remain in place.
+- Skills content is based on existing approved site descriptions; no proficiency ratings or new credentials were added.
+- Course list carries forward the existing nine completed and three planned entries. MCSA 2025 is explicitly a five-course training package, not an official vendor certification. No certificate downloads were added.
+- Contact pages reuse currently published email, LinkedIn, Telegram, WhatsApp, Instagram, and vCard details.
+- Added equivalent-page language switching, active navigation, SEO metadata, and reciprocal sitemap entries. Static validator coverage and CI follow-up pending.
+
+
+## Final QA checkpoint — 2026-12-19
+- Reviewed the full branch diff against main. Confirmed both homepages are byte-for-byte unchanged outside their primary navigation blocks.
+- Confirmed existing About and Projects page content is unchanged outside navigation and menu-script updates; each retains one header and one navigation landmark.
+- Confirmed all twelve localized documents (two homepages plus ten destination pages) have one H1, one main landmark, correct language/direction, canonical URL, reciprocal language alternates, full five-destination navigation, no-JS state, and social metadata through source-level assertions.
+- Confirmed sitemap contains all twelve localized URLs.
+- GitHub Actions run 50392926525 — Static site checks — succeeded, including the exact command `python scripts/validate_site.py`.
+- PR #3: https://github.com/hashemiamir480-boop/personal-website/pull/3; branch `feat/ten-bilingual-standalone-pages`; latest implementation commit at review time `0d1e13978b96b31d187a723c8405fed10aeffdd5`. PR is open and unmerged.
+- Production Pages deployment has not been run for this branch because the PR is intentionally unmerged. Existing main deployment is separate and does not include these proposed changes.
+- Local shell clone was unavailable because github.com DNS resolution is blocked in this runtime; CI executed the validator successfully.
+
+
+## 2026-12-19 — Latest PR #3 checkpoint and documentation reconciliation
+
+- Previous implementation/QA checkpoint recorded in the timeline: `0d1e13978b96b31d187a723c8405fed10aeffdd5`. This is retained as historical context, not the current branch head.
+- Latest branch checkpoint before this documentation reconciliation: `24cfdee3301f16e52a6fcf2400ddf022c0b99039` on `feat/ten-bilingual-standalone-pages`. The branch head was verified against PR #3.
+- GitHub Actions run [50393081552](https://github.com/hashemiamir480-boop/personal-website/actions/runs/50393081552) — **Static site checks: SUCCESS**; event: `pull_request`; actual tested commit: `24cfdee3301f16e52a6fcf2400ddf022c0b99039`. The workflow executed `python scripts/validate_site.py`; the recorded validator output is `Static site validation passed: 14 HTML pages checked.`
+- Site architecture at this checkpoint: Persian homepage plus five standalone destination pages under `fa/`; English homepage plus five standalone destination pages under `en/`. Both language sets use the shared `css/style.css`. The validator and workflow are under `scripts/` and `.github/workflows/`; crawler discovery uses `sitemap.xml` and `robots.txt`.
+- Canonical URLs, reciprocal `hreflang`, Open Graph/Twitter metadata, and sitemap coverage are part of the ten-page implementation.
+- Browser rendering/screenshots, Lighthouse, real-device responsive testing, keyboard interaction testing on real devices, and screen-reader testing: **NOT PERFORMED**. Static CI is not a substitute for these checks.
+- PR #3 remains **OPEN and UNMERGED**. No production deployment is claimed for this branch; any previously recorded GitHub Pages deployment belongs to the then-published `main` branch and is not evidence that this PR is live.
+- Documentation reconciliation updates `SITE_MAINTENANCE.md`, `TASKS.md`, and this work log only; website source, personal details, résumé data, and course statuses are outside scope.
+
+
+## 2026-12-19 — Documentation checkpoint follow-up
+
+- Updated exactly three documentation files on `feat/ten-bilingual-standalone-pages`: `docs/maintenance/SITE_MAINTENANCE.md`, `docs/project-management/TASKS.md`, and `docs/project-management/PROGRESS.md`. This follow-up records the prior documentation checkpoint and CI result; no HTML, CSS, or JavaScript files were changed.
+- Latest implementation checkpoint remains `24cfdee3301f16e52a6fcf2400ddf022c0b99039`; latest documentation checkpoint before this follow-up was `6b7683754dd1eb6a4a4107d11df853033a56229b`.
+- GitHub Actions run [50480689242](https://github.com/hashemiamir480-boop/personal-website/actions/runs/50480689242), run #68 (`Static site checks`): **SUCCESS**. This successful run is associated with documentation commit `6b7683754dd1eb6a4a4107d11df853033a56229b`.
+- Browser testing, Lighthouse, and real-device testing remain **NOT PERFORMED**; this CI result does not represent those checks.
+- PR #3 remains **OPEN / UNMERGED**. No merge or production deployment is claimed.
+
+
+## 2026-12-19 — Final PR #3 documentation checkpoint reconciliation
+
+- Updated `docs/project-management/TASKS.md` and `docs/project-management/PROGRESS.md` to reconcile the current implementation and documentation checkpoints. This follow-up commit contains documentation changes only; no HTML, CSS, or JavaScript files were changed.
+- Implementation checkpoint remains `24cfdee3301f16e52a6fcf2400ddf022c0b99039`.
+- Previous documentation checkpoint `6b7683754dd1eb6a4a4107d11df853033a56229b` is retained as historical context. The latest documentation checkpoint before this reconciliation is `a67115dd7f0308066dfd34e3f43417d3c6489ee2`.
+- GitHub Actions run [50481223691](https://github.com/hashemiamir480-boop/personal-website/actions/runs/50481223691), run #69 (`Static site checks`): **SUCCESS**, associated with documentation-only commit `a67115dd7f0308066dfd34e3f43417d3c6489ee2`.
+- Browser testing, Lighthouse, and real-device testing remain **NOT PERFORMED**. The successful static CI run does not replace these tests.
+- PR #3 remains **OPEN / UNMERGED**. This branch has not been published to Production; no Production deployment is claimed.
+
+
+## 2026-12-19 — Final PR #3 documentation reconciliation (checkpoint follow-up)
+
+- Updated only `docs/project-management/TASKS.md` and `docs/project-management/PROGRESS.md` for this reconciliation; no HTML, CSS, or JavaScript files were changed.
+- Implementation checkpoint remains `24cfdee3301f16e52a6fcf2400ddf022c0b99039`.
+- Previous documentation checkpoint `a67115dd7f0308066dfd34e3f43417d3c6489ee2` is retained as historical context. The latest verified documentation checkpoint immediately before this reconciliation was `bb7c04f6e3238f66442ec0d186a8812e7c95435a`.
+- GitHub Actions run [50481510509](https://github.com/hashemiamir480-boop/personal-website/actions/runs/50481510509), run #71 (`Static site checks`): **SUCCESS**, associated with pre-reconciliation commit `bb7c04f6e3238f66442ec0d186a8812e7c95435a`.
+- Browser testing, Lighthouse, and real-device testing remain **NOT PERFORMED**.
+- PR #3 remains **OPEN / UNMERGED**. No Production deployment has been performed or is claimed.
+- Git's commit model does not permit a commit to contain its own SHA. The two documentation updates therefore create subsequent commit(s); their actual SHA is available from the branch history rather than being self-recorded inside the same commit.
