@@ -140,3 +140,15 @@
 - PR #3: https://github.com/hashemiamir480-boop/personal-website/pull/3; branch `feat/ten-bilingual-standalone-pages`; latest implementation commit at review time `0d1e13978b96b31d187a723c8405fed10aeffdd5`. PR is open and unmerged.
 - Production Pages deployment has not been run for this branch because the PR is intentionally unmerged. Existing main deployment is separate and does not include these proposed changes.
 - Local shell clone was unavailable because github.com DNS resolution is blocked in this runtime; CI executed the validator successfully.
+
+
+## 2026-12-19 — Latest PR #3 checkpoint and documentation reconciliation
+
+- Previous implementation/QA checkpoint recorded in the timeline: `0d1e13978b96b31d187a723c8405fed10aeffdd5`. This is retained as historical context, not the current branch head.
+- Latest branch checkpoint before this documentation reconciliation: `24cfdee3301f16e52a6fcf2400ddf022c0b99039` on `feat/ten-bilingual-standalone-pages`. The branch head was verified against PR #3.
+- GitHub Actions run [50393081552](https://github.com/hashemiamir480-boop/personal-website/actions/runs/50393081552) — **Static site checks: SUCCESS**; event: `pull_request`; actual tested commit: `24cfdee3301f16e52a6fcf2400ddf022c0b99039`. The workflow executed `python scripts/validate_site.py`; the recorded validator output is `Static site validation passed: 14 HTML pages checked.`
+- Site architecture at this checkpoint: Persian homepage plus five standalone destination pages under `fa/`; English homepage plus five standalone destination pages under `en/`. Both language sets use the shared `css/style.css`. The validator and workflow are under `scripts/` and `.github/workflows/`; crawler discovery uses `sitemap.xml` and `robots.txt`.
+- Canonical URLs, reciprocal `hreflang`, Open Graph/Twitter metadata, and sitemap coverage are part of the ten-page implementation.
+- Browser rendering/screenshots, Lighthouse, real-device responsive testing, keyboard interaction testing on real devices, and screen-reader testing: **NOT PERFORMED**. Static CI is not a substitute for these checks.
+- PR #3 remains **OPEN and UNMERGED**. No production deployment is claimed for this branch; any previously recorded GitHub Pages deployment belongs to the then-published `main` branch and is not evidence that this PR is live.
+- Documentation reconciliation updates `SITE_MAINTENANCE.md`, `TASKS.md`, and this work log only; website source, personal details, résumé data, and course statuses are outside scope.
