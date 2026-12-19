@@ -1,5 +1,21 @@
 # Website Work Log
 
+## 2026-12-19 — Repository status reconciliation (DOCS-001)
+
+- Reconciled the project-management record against GitHub. PR #3, **Ten standalone bilingual destination pages**, is closed and merged with merge commit `c82b4f7449013348e23e2551476fcf4ec7e6ea7d`.
+- PR #4, **Formal team roles and QA workflow**, is closed and merged with merge commit `24d950d36e1f47297089011e70e733d8994a3697`.
+- PR #5, **Bilingual Skills, Courses and Contact redesign**, is closed and merged with merge commit `3896f4101274358a2bb4268b78c1a8b08cc1d150`.
+- Current `main` checkpoint is `3896f4101274358a2bb4268b78c1a8b08cc1d150`, the PR #5 merge commit.
+- Post-merge GitHub Actions [run #80](https://github.com/hashemiamir480-boop/personal-website/actions/runs/50486655866) (run ID `50486655866`, event `push`, workflow `Static site checks`) completed **SUCCESS** on that exact main commit. The job ran `python scripts/validate_site.py`; output: `Static site validation passed: 14 HTML pages checked.`
+- **Owner visual confirmation:** the owner confirmed that the Persian and English live homepage URLs opened and their visual output was satisfactory. This confirmation covers the owner's observed homepage experience only; it is not a complete automated browser test, responsive audit, accessibility audit, or Lighthouse audit.
+- **Jonas — Mission #006:** live browser verification remained **BLOCKED / INCONCLUSIVE** because the QA environment could not resolve or access the production domain. No successful independent live-browser verification is claimed.
+- **Outstanding evidence gaps:** live browser verification, mobile/responsive checks, accessibility and assistive-technology checks, and Lighthouse measurements remain outstanding. The successful static validator/CI run does not replace these checks.
+- **CONTENT-001:** unresolved; the education wording discrepancy remains pending the owner's confirmation of the correct wording. No wording was guessed or changed in this reconciliation.
+- **SEO-001:** informational, low-priority metadata observation; it is not treated as an urgent defect or as completed optimization.
+- Historical entries below retain their original contemporaneous statuses and are not rewritten. Their earlier references to PR #3 being open/unmerged describe the state at those earlier checkpoints only; the merged state above is authoritative as of this reconciliation.
+- This DOCS-001 work is documentation-only. No website source, visual design, résumé, personal/contact information, course details, or course counts/statuses were changed. No certificate downloads were introduced.
+
+
 ## 2026-12-18
 
 | Time | Activity | Files | Result | Tests / Notes | Status |
